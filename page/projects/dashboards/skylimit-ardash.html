@@ -1,11 +1,13 @@
 <!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://js.puter.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://cdn.plot.ly https://cdn-static.trendlyne.com https://cdn.apitiny.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; media-src 'self'; connect-src 'self' https://api.puter.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com https://trendlyne.com; frame-src https://www.youtube.com https://www.scribd.com https://www.slideshare.net https://www.linkedin.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; upgrade-insecure-requests">
+  <!-- NOTE: frame-ancestors is intentionally omitted; browsers ignore it in a meta CSP. Clickjacking is mitigated in script. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://js.puter.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdn.plot.ly https://cdn-static.trendlyne.com https://cdn.apitiny.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; media-src 'self'; connect-src 'self' https://api.puter.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com https://trendlyne.com; frame-src https://www.youtube.com https://www.scribd.com https://www.slideshare.net https://www.linkedin.com; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Skylimit AR Aging Dashboard | Receivables Analytics | Anjani Kumar Mishra</title>
-  <meta name="description" content="Accounts receivable aging dashboard with Tally ERP integration, dynamic risk assessment, and automated client messaging - built by Anjani Kumar Mishra.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Skylimit AR Aging Dashboard | Anjani Kumar Mishra</title>
+  <meta name="description" content="Client-side accounts receivable aging dashboard for Tally ERP exports: aging buckets, payment tracking, calling list, and CSV/PDF/Excel reports. Data stays in your browser.">
   <meta name="author" content="Anjani Kumar Mishra">
-  <meta name="keywords" content="AR aging, accounts receivable, Tally ERP, dashboard, Skylimit, risk assessment, invoice tracking, payment collection, Anjani Kumar Mishra, ACCA, finance, analytics">
+  <meta name="keywords" content="AR aging, accounts receivable, Tally ERP, dashboard, Skylimit, invoice tracking, payment collection, Anjani Kumar Mishra, ACCA, finance, analytics">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="googlebot" content="index, follow">
   <meta name="bingbot" content="index, follow">
@@ -17,23 +19,25 @@
   <link rel="me" href="https://twitter.com/in_akmm">
     <link rel="alternate" hreflang="x-default" href="https://inakm.github.io/page/projects/dashboards/skylimit-ardash.html">
     <link rel="alternate" hreflang="en" href="https://inakm.github.io/page/projects/dashboards/skylimit-ardash.html">
-  <link rel="icon" type="image/png" href="../../../assets/images/projects/SkyLimit_AR_Logo.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../../../assets/images/projects/SkyLimit_AR_Logo.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../../../assets/images/projects/SkyLimit_AR_Logo_48.png">
+  <link rel="apple-touch-icon" sizes="96x96" href="../../../assets/images/projects/SkyLimit_AR_Logo_96.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://inakm.github.io/page/projects/dashboards/skylimit-ardash.html">
   <meta property="og:title" content="Skylimit AR Aging Dashboard | Anjani Kumar Mishra">
-  <meta property="og:description" content="Accounts Receivable aging dashboard with Tally ERP integration, multi-agent sync, dynamic risk assessment, and automated client messaging — built by Anjani Kumar Mishra for AR management.">
+  <meta property="og:description" content="Client-side AR aging dashboard for Tally ERP exports, with payment tracking, calling list, and report exports. Your data stays in your browser.">
   <meta property="og:image" content="https://inakm.github.io/assets/images/projects/SkyLimit_AR_Mockup.webp">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Skylimit AR Aging Dashboard showing receivables KPIs and aging charts">
+  <meta property="og:image:width" content="726">
+  <meta property="og:image:height" content="384">
   <meta property="og:locale" content="en_IN">
   <meta property="og:site_name" content="Anjani Kumar Mishra Portfolio">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@in_akmm">
   <meta name="twitter:creator" content="@in_akmm">
   <meta name="twitter:title" content="Skylimit AR Aging Dashboard | Anjani Kumar Mishra">
-  <meta name="twitter:description" content="Accounts Receivable aging dashboard with Tally ERP integration, multi-agent sync, dynamic risk assessment, and automated client messaging — built by Anjani Kumar Mishra for AR management.">
+  <meta name="twitter:description" content="Client-side AR aging dashboard for Tally ERP exports, with payment tracking, calling list, and report exports. Your data stays in your browser.">
   <meta name="twitter:image" content="https://inakm.github.io/assets/images/projects/SkyLimit_AR_Mockup.webp">
+  <meta name="twitter:image:alt" content="Skylimit AR Aging Dashboard showing receivables KPIs and aging charts">
 
     <meta name="linkedin:owner" content="https://linkedin.com/in/inakmm">
 
@@ -48,7 +52,7 @@
       "name": "Anjani Kumar Mishra",
       "url": "https://inakm.github.io"
     },
-    "description": "Accounts Receivable aging dashboard with Tally ERP integration, multi-agent sync, dynamic risk assessment, and automated client messaging.",
+    "description": "Client-side accounts receivable aging dashboard for Tally ERP exports, with payment tracking, calling list, and report exports.",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "Web",
     "browserRequirements": "Requires JavaScript. Uses IndexedDB for local storage.",
@@ -76,14 +80,13 @@
   <link rel="preconnect" href="https://cdnjs.cloudflare.com">
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
   <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha384-t1nt8BQoYMLFN5p42tRAtuAAFQaCQODekUVeKKZrEnEyp4H2R0RHFz0KWpmj7i8g" crossorigin="anonymous" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="../../../assets/css/tailwind-compiled.css">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.3/dist/jspdf.plugin.autotable.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" integrity="sha384-vsrfeLOOY6KuIYKDlmVH5UiBmgIdB1oEf7p01YgWHuqmOHfZr374+odEv96n9tNC" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js" integrity="sha384-y49Zu59jZHJL/PLKgZPv3k2WI9c0Yp3pWB76V8OBVCb0QBKS8l4Ff3YslzHVX76Y" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js" integrity="sha384-D/t0ZMqQW31H3az8ktEiNb39wyKnS82iFY52QPACM+IjKW3jDUhyIgh2PApRqJZs" crossorigin="anonymous" defer></script>
+  <!-- XLSX (0.20.2+, fixes CVE-2023-30533 / CVE-2024-22363) and jsPDF are lazy-loaded on first use. -->
+
   <style>
     *,
     *::before,
@@ -674,22 +677,59 @@
     .sk-badge { height: 22px; width: 70px; border-radius: 9999px; }
     .sk-tab { height: 42px; border-radius: 0.75rem; margin-bottom: 14px; }
     .sk-pill { height: 28px; width: 90px; border-radius: 9999px; }
+
+    /* Accessibility helpers */
+    .skip-link {
+      position: absolute; left: 12px; top: -60px; z-index: 100000;
+      background: #f3c623; color: #111; padding: 10px 16px; border-radius: 8px;
+      font-weight: 700; transition: top .15s ease;
+    }
+    .skip-link:focus { top: 12px; }
+    :focus-visible { outline: 2px solid #f3c623; outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+    }
+    @media print {
+      .no-print, nav, footer, .toast, #uploadZone, .tab-btn { display: none !important; }
+      .tab-panel { display: block !important; }
+      body { background: #fff !important; color: #000 !important; }
+    }
   </style>
   <link rel="stylesheet" href="../../../assets/css/view-transitions.css">
   <link rel="stylesheet" href="../../../assets/css/premium-nav.css">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-H33DSQYB78"></script>
-    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-H33DSQYB78');</script>
+  <script>
+    // Google Analytics is loaded only after explicit consent.
+    (function () {
+      var KEY = 'skylimit-analytics-consent';
+      window.__loadAnalytics = function () {
+        if (window.__gaLoaded) return;
+        window.__gaLoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-H33DSQYB78';
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', 'G-H33DSQYB78', { anonymize_ip: true });
+      };
+      try {
+        if (localStorage.getItem(KEY) === 'granted') window.__loadAnalytics();
+      } catch (e) { /* storage may be blocked */ }
+    })();
+  </script>
 </head>
 <body class="antialiased relative font-sans selection:bg-brand-highlight selection:text-black" style="color-scheme: dark;"><noscript><div style="padding: 20px; background: #222; color: white; text-align: center;">This portfolio requires JavaScript to load interactive elements. Please enable JavaScript or view the static text summaries below.</div></noscript>
 
-  <div id="toast" class="toast"></div>
+  <a href="#mainContent" class="skip-link">Skip to dashboard content</a>
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
   
   <nav id="mainNav" class="fixed top-4 md:top-6 left-1/2 -translate-x-1/2 z-50 w-[94%] max-w-6xl">
     <div class="bg-black/40 backdrop-blur-xl border border-white/10 rounded-full px-4 md:px-5 py-3 md:py-3.5 flex justify-between items-center shadow-[0_4px_20px_rgba(0,0,0,0.05)]">
       
       <a href="#hero" class="flex items-center gap-2.5 shrink-0">
-        <img src="../../../assets/images/projects/SkyLimit_AR_Logo.png" alt="Skylimit" class="h-7 md:h-8 w-auto">
+        <img src="../../../assets/images/projects/SkyLimit_AR_Logo_96.png" srcset="../../../assets/images/projects/SkyLimit_AR_Logo_48.png 1x, ../../../assets/images/projects/SkyLimit_AR_Logo_96.png 2x" width="96" height="96" alt="Skylimit" class="h-7 md:h-8 w-auto">
         <span class="hidden sm:block text-[13px] font-extrabold uppercase tracking-wider text-white leading-tight">AR<span class="text-white/60"> / </span>Dashboard</span>
       </a>
       
@@ -709,7 +749,8 @@
         <div class="relative nav-dropdown-wrap" id="outputDropdownWrap">
           <button onclick="toggleDropdown('outputDropdown')" class="hover:text-white transition-colors px-2.5 py-1.5 rounded-full hover:bg-white/5 flex items-center gap-1 whitespace-nowrap"><i class="fa-solid fa-download mr-1"></i> Output <i class="fa-solid fa-chevron-down text-[8px]"></i></button>
           <div class="nav-dropdown" id="outputDropdown">
-            <button onclick="exportSyncFile(); closeDropdown('outputDropdown')"><i class="fa-solid fa-cloud-arrow-up text-white/60" style="width:18px"></i> Sync JSON</button>
+            <button onclick="exportSyncFile(); closeDropdown('outputDropdown')"><i class="fa-solid fa-cloud-arrow-up text-white/60" style="width:18px"></i> Export Sync JSON</button>
+            <button onclick="showUploadModal('sync'); closeDropdown('outputDropdown')"><i class="fa-solid fa-cloud-arrow-down text-white/60" style="width:18px"></i> Import Sync JSON</button>
             <button onclick="exportCSV(); closeDropdown('outputDropdown')"><i class="fa-solid fa-file-csv text-white/60" style="width:18px"></i> CSV Report</button>
             <button onclick="exportPDF(); closeDropdown('outputDropdown')"><i class="fa-solid fa-file-pdf text-white/60" style="width:18px"></i> PDF Report</button>
             <div class="h-px bg-white/10 my-1"></div>
@@ -720,7 +761,7 @@
           </div>
         </div>
         <span class="w-px h-5 bg-white/10 mx-1"></span>
-        <button onclick="showClearModal()" class="hover:text-red-600 transition-colors px-2.5 py-1.5 rounded-full hover:bg-red-50"><i class="fa-solid fa-trash-can mr-1"></i> Clear</button>
+        <button onclick="showClearModal()" class="hover:text-red-600 transition-colors px-2.5 py-1.5 rounded-full hover:bg-red-500/10"><i class="fa-solid fa-trash-can mr-1"></i> Clear</button>
       </div>
       
       <div class="md:hidden flex gap-1.5">
@@ -737,14 +778,15 @@
         <hr class="border-white/10 my-1">
         
         <div class="text-xs font-bold uppercase tracking-widest text-white/60 px-3 pt-1 pb-1">Output</div>
-        <button onclick="exportSyncFile(); document.getElementById('mobileMenu').classList.add('hidden')" class="hover:bg-white/5 px-3 py-2.5 rounded-xl text-left flex items-center gap-3"><i class="fa-solid fa-cloud-arrow-up w-5 text-white/60"></i> Sync JSON</button>
+        <button onclick="exportSyncFile(); document.getElementById('mobileMenu').classList.add('hidden')" class="hover:bg-white/5 px-3 py-2.5 rounded-xl text-left flex items-center gap-3"><i class="fa-solid fa-cloud-arrow-up w-5 text-white/60"></i> Export Sync JSON</button>
+        <button onclick="showUploadModal('sync'); document.getElementById('mobileMenu').classList.add('hidden')" class="hover:bg-white/5 px-3 py-2.5 rounded-xl text-left flex items-center gap-3"><i class="fa-solid fa-cloud-arrow-down w-5 text-white/60"></i> Import Sync JSON</button>
         <button onclick="exportCSV(); document.getElementById('mobileMenu').classList.add('hidden')" class="hover:bg-white/5 px-3 py-2.5 rounded-xl text-left flex items-center gap-3"><i class="fa-solid fa-file-csv w-5 text-white/60"></i> CSV Report</button>
         <button onclick="exportPDF(); document.getElementById('mobileMenu').classList.add('hidden')" class="hover:bg-white/5 px-3 py-2.5 rounded-xl text-left flex items-center gap-3"><i class="fa-solid fa-file-pdf w-5 text-white/60"></i> PDF Report</button>
         <button onclick="exportInvoiceAgingReport(); document.getElementById('mobileMenu').classList.add('hidden')" class="hover:bg-white/5 px-3 py-2.5 rounded-xl text-left flex items-center gap-3"><i class="fa-solid fa-file-invoice w-5 text-white/60"></i> Invoice Aging Report</button>
         <button onclick="exportVendorPaymentTrends(); document.getElementById('mobileMenu').classList.add('hidden')" class="hover:bg-white/5 px-3 py-2.5 rounded-xl text-left flex items-center gap-3"><i class="fa-solid fa-chart-line w-5 text-white/60"></i> Payment Trends Report</button>
         <button onclick="exportLedgerExcel(); document.getElementById('mobileMenu').classList.add('hidden')" class="hover:bg-white/5 px-3 py-2.5 rounded-xl text-left flex items-center gap-3"><i class="fa-solid fa-table-list w-5 text-white/60"></i> Paid/Unpaid Ledger</button>
         <hr class="border-white/10 my-1">
-        <button onclick="showClearModal(); document.getElementById('mobileMenu').classList.add('hidden')" class="hover:bg-red-50 px-3 py-2.5 rounded-xl text-left flex items-center gap-3 text-red-600"><i class="fa-solid fa-trash-can w-5"></i> Clear Database</button>
+        <button onclick="showClearModal(); document.getElementById('mobileMenu').classList.add('hidden')" class="hover:bg-red-500/10 px-3 py-2.5 rounded-xl text-left flex items-center gap-3 text-red-600"><i class="fa-solid fa-trash-can w-5"></i> Clear Database</button>
       </div>
     </div>
   </nav>
@@ -770,7 +812,7 @@
     </div>
   </header>
 
-  <main class="max-w-7xl mx-auto px-4 md:px-6 pb-20 relative z-10">
+  <main id="mainContent" tabindex="-1" class="max-w-7xl mx-auto px-4 md:px-6 pb-20 relative z-10">
 
     
     <section id="zeroState" class="liquid-glass border border-white/10 rounded-2xl p-8 md:p-12 mb-6 text-center">
@@ -881,7 +923,7 @@
         <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
           <p class="text-xs uppercase tracking-widest text-white/70 font-bold">Aging Bucket Summary</p>
           <div class="flex items-center gap-2">
-            <label class="text-[10px] font-bold uppercase tracking-widest text-white/60">Age Based On:</label>
+            <label for="ageBasisSelect" class="text-[10px] font-bold uppercase tracking-widest text-white/60">Age Based On:</label>
             <select id="ageBasisSelect" onchange="toggleAgeBasis()" class="min-w-[130px] text-xs">
               <option value="dueDate">Due Date</option>
               <option value="invoiceDate">Invoice Date</option>
@@ -896,13 +938,13 @@
     
     <section class="flex flex-wrap items-center gap-3 mb-6 p-4 bg-white/5 rounded-2xl border border-white/10">
       <div class="flex items-center gap-2">
-        <label class="text-[11px] font-bold uppercase tracking-widest text-white/60">Group:</label>
+        <label for="filterGroup" class="text-[11px] font-bold uppercase tracking-widest text-white/60">Group:</label>
         <select id="filterGroup" onchange="applyFilters()" class="min-w-[150px]">
           <option value="__all">All Groups</option>
         </select>
       </div>
       <div class="flex items-center gap-2">
-        <label class="text-[11px] font-bold uppercase tracking-widest text-white/60">Aging:</label>
+        <label for="filterAgingBucket" class="text-[11px] font-bold uppercase tracking-widest text-white/60">Aging:</label>
         <select id="filterAgingBucket" onchange="applyFilters()" class="min-w-[150px]">
           <option value="__all">All Buckets</option>
           <option value="Current (0-30d)">Current (0-30d)</option>
@@ -912,7 +954,7 @@
         </select>
       </div>
       <div class="flex items-center gap-2">
-        <label class="text-[11px] font-bold uppercase tracking-widest text-white/60">Call Status:</label>
+        <label for="filterCallStatus" class="text-[11px] font-bold uppercase tracking-widest text-white/60">Call Status:</label>
         <select id="filterCallStatus" onchange="applyFilters()" class="min-w-[150px]">
           <option value="__all">All Statuses</option>
           <option value="Not Called">Pending (Not Called)</option>
@@ -922,7 +964,7 @@
         </select>
       </div>
       <button onclick="resetFilters()" class="btn-secondary text-xs whitespace-nowrap"><i class="fa-solid fa-rotate-left mr-1"></i> Reset</button>
-      <span class="text-xs text-white/50 ml-auto whitespace-nowrap" id="recordCount">0 records</span>
+      <span class="text-xs text-white/70 ml-auto whitespace-nowrap" id="recordCount">0 records</span>
     </section>
 
     
@@ -935,19 +977,19 @@
       </div>
       <div class="sk-target liquid-glass border border-white/10 rounded-xl p-5 chart-box">
         <p class="chart-title mb-3 text-center">Aging Bucket Distribution</p>
-        <canvas id="chartAging"></canvas>
+        <canvas id="chartAging" role="img" aria-label="Aging bucket distribution chart"></canvas>
       </div>
       <div class="sk-target liquid-glass border border-white/10 rounded-xl p-5 chart-box">
         <p class="chart-title mb-3 text-center">Outstanding by Group</p>
-        <canvas id="chartOutstandingByCollector"></canvas>
+        <canvas id="chartOutstandingByCollector" role="img" aria-label="Outstanding amount by collector chart"></canvas>
       </div>
       <div class="sk-target liquid-glass border border-white/10 rounded-xl p-5 chart-box">
         <p class="chart-title mb-3 text-center">90+ Days by Group</p>
-        <canvas id="chartHighRiskByCollector"></canvas>
+        <canvas id="chartHighRiskByCollector" role="img" aria-label="High risk outstanding by collector chart"></canvas>
       </div>
       <div class="sk-target liquid-glass border border-white/10 rounded-xl p-5 chart-box">
         <p class="chart-title mb-3 text-center">Call Status Summary</p>
-        <canvas id="chartCallStatus"></canvas>
+        <canvas id="chartCallStatus" role="img" aria-label="Call status distribution chart"></canvas>
       </div>
     </section>
 
@@ -967,7 +1009,7 @@
         <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
           <p class="text-xs uppercase tracking-widest text-white/70 font-bold">TOP OVERDUE PARTIES</p>
           <div class="flex items-center gap-2">
-            <label class="text-[10px] font-bold uppercase tracking-widest text-white/60">Show</label>
+            <label for="topOverdueLimit" class="text-[10px] font-bold uppercase tracking-widest text-white/60">Show</label>
             <select id="topOverdueLimit" onchange="changeTopOverdueLimit(this.value)" class="min-w-[90px] text-xs">
               <option value="10">Top 10</option>
               <option value="25">Top 25</option>
@@ -991,7 +1033,7 @@
             <tbody id="topOverdueBody"></tbody>
           </table>
         </div>
-        <p class="text-xs text-white/50 text-center mt-3" id="topOverdueEmpty">No overdue data</p>
+        <p class="text-xs text-white/70 text-center mt-3" id="topOverdueEmpty">No overdue data</p>
       </div>
     </section>
 
@@ -1029,10 +1071,10 @@
         <div class="sk-shimmer sk-tab"></div>
       </div>
       <div class="sk-target">
-      <div class="flex border-b border-white/10">
-        <button class="tab-btn active" onclick="switchTab('ledger')" id="tabLedger"><i class="fa-solid fa-book mr-2"></i> Master Ledger <span id="badgeLedger" class="hidden text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-brand-highlight text-black ml-1"></span></button>
-        <button class="tab-btn" onclick="switchTab('payment')" id="tabPayment"><i class="fa-solid fa-money-bill mr-2"></i> Payment Desk <span id="badgePayment" class="hidden text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-white/10 text-white/70 ml-1"></span></button>
-        <button class="tab-btn" onclick="switchTab('calling')" id="tabCalling"><i class="fa-solid fa-phone mr-2"></i> Calling List <span id="badgeCalling" class="hidden text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-red-600 text-white ml-1"></span></button>
+      <div class="flex border-b border-white/10" role="tablist" aria-label="Dashboard views">
+        <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="panelLedger" tabindex="0" onclick="switchTab('ledger')" id="tabLedger"><i class="fa-solid fa-book mr-2" aria-hidden="true"></i> Master Ledger <span id="badgeLedger" class="hidden text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-brand-highlight text-black ml-1"></span></button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panelPayment" tabindex="-1" onclick="switchTab('payment')" id="tabPayment"><i class="fa-solid fa-money-bill mr-2" aria-hidden="true"></i> Payment Desk <span id="badgePayment" class="hidden text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-white/10 text-white/70 ml-1"></span></button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panelCalling" tabindex="-1" onclick="switchTab('calling')" id="tabCalling"><i class="fa-solid fa-phone mr-2" aria-hidden="true"></i> Calling List <span id="badgeCalling" class="hidden text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-red-600 text-white ml-1"></span></button>
       </div>
       </div>
     </section>
@@ -1060,22 +1102,22 @@
         <div class="tab-search-bar">
           <div class="input-wrapper search-enhanced flex-1 min-w-[200px]">
             <i class="fa-solid fa-search input-icon"></i>
-            <input type="text" id="ledgerSearch" placeholder="Search party, invoice, group..." oninput="debouncedRenderLedger()" class="w-full">
+            <input type="text" id="ledgerSearch" placeholder="Search party, invoice, group..." aria-label="Search ledger" oninput="debouncedRenderLedger()" class="w-full">
           </div>
-          <select id="ledgerSort" onchange="renderLedger()">
+          <select id="ledgerSort" aria-label="Sort ledger" onchange="renderLedger()">
             <option value="party">Sort: Party</option>
             <option value="amount">Sort: Amount</option>
             <option value="overdue">Sort: Overdue Days</option>
             <option value="aging">Sort: Aging Bucket</option>
             <option value="date">Sort: Due Date</option>
           </select>
-          <button class="sort-btn" id="ledgerSortDir" onclick="toggleLedgerSort()"><i class="fa-solid fa-arrow-down-wide-short"></i></button>
-          <select id="ledgerStatusFilter" onchange="renderLedger()">
+          <button class="sort-btn" id="ledgerSortDir" aria-label="Toggle sort direction" onclick="toggleLedgerSort()"><i class="fa-solid fa-arrow-down-wide-short" aria-hidden="true"></i></button>
+          <select id="ledgerStatusFilter" aria-label="Filter ledger by status" onchange="renderLedger()">
             <option value="__all">All Statuses</option>
             <option value="Unpaid">Unpaid</option>
             <option value="Paid">Paid</option>
           </select>
-          <label class="text-[10px] font-bold uppercase tracking-widest text-white/60 ml-1">Age:</label>
+          <label for="ledgerAgeBasis" class="text-[10px] font-bold uppercase tracking-widest text-white/60 ml-1">Age:</label>
           <select id="ledgerAgeBasis" onchange="toggleLedgerAgeBasis()" class="min-w-[110px] text-xs">
             <option value="dueDate">Due Date</option>
             <option value="invoiceDate">Invoice Date</option>
@@ -1125,24 +1167,24 @@
         <p class="text-sm uppercase tracking-widest text-white/70 mb-4"><i class="fa-solid fa-money-bill-wave mr-2"></i>Log Payment Received</p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
-            <label class="text-xs font-bold uppercase tracking-widest text-white/60 mb-1.5">Date</label>
+            <label for="paymentDate" class="text-xs font-bold uppercase tracking-widest text-white/60 mb-1.5">Date</label>
             <input type="date" id="paymentDate" class="w-full">
           </div>
           <div class="relative">
-            <label class="text-xs font-bold uppercase tracking-widest text-white/60 mb-1.5">Party Name</label>
-            <input type="text" id="paymentCustomer" placeholder="Type customer name..." oninput="debouncedSuggestCustomers()" class="w-full">
-            <div class="autocomplete-items hidden" id="paymentSuggestions"></div>
+            <label for="paymentCustomer" class="text-xs font-bold uppercase tracking-widest text-white/60 mb-1.5">Party Name</label>
+            <input type="text" id="paymentCustomer" placeholder="Type customer name..." autocomplete="off" role="combobox" aria-expanded="false" aria-controls="paymentSuggestions" aria-autocomplete="list" oninput="debouncedSuggestCustomers()" onkeydown="handleCustomerKeydown(event)" onblur="setTimeout(hideCustomerSuggestions, 150)" class="w-full">
+            <div class="autocomplete-items hidden" id="paymentSuggestions" role="listbox" aria-label="Customer suggestions"></div>
           </div>
           <div>
-            <label class="text-xs font-bold uppercase tracking-widest text-white/60 mb-1.5">Invoice</label>
+            <label for="paymentInvoice" class="text-xs font-bold uppercase tracking-widest text-white/60 mb-1.5">Invoice</label>
             <select id="paymentInvoice" class="w-full"><option value="">-- Select customer first --</option></select>
           </div>
           <div>
-            <label class="text-xs font-bold uppercase tracking-widest text-white/60 mb-1.5">Amount Received (₹)</label>
+            <label for="paymentAmount" class="text-xs font-bold uppercase tracking-widest text-white/60 mb-1.5">Amount Received (₹)</label>
             <input type="number" id="paymentAmount" placeholder="0.00" min="0" step="0.01" class="w-full">
           </div>
           <div>
-            <label class="text-xs font-bold uppercase tracking-widest text-white/60 mb-1.5">Remark</label>
+            <label for="paymentRemark" class="text-xs font-bold uppercase tracking-widest text-white/60 mb-1.5">Remark</label>
             <input type="text" id="paymentRemark" placeholder="e.g. Paid by Cheque, Bank Transfer..." class="w-full">
           </div>
           <div class="flex items-end">
@@ -1155,7 +1197,7 @@
           <div class="flex items-center gap-2 flex-1 max-w-xs">
             <div class="input-wrapper search-enhanced w-full">
               <i class="fa-solid fa-search input-icon"></i>
-              <input type="text" id="paymentSearch" placeholder="Search party, invoice, remark..." oninput="debouncedRenderPaymentLog()" class="w-full">
+              <input type="text" id="paymentSearch" placeholder="Search party, invoice, remark..." aria-label="Search payment log" oninput="debouncedRenderPaymentLog()" class="w-full">
             </div>
           </div>
           <button onclick="exportPaymentLogsExcel()" class="btn-primary text-xs whitespace-nowrap"><i class="fa-solid fa-file-excel mr-1"></i> Export Excel</button>
@@ -1197,16 +1239,16 @@
         <div class="tab-search-bar">
           <div class="input-wrapper search-enhanced flex-1 min-w-[200px]">
             <i class="fa-solid fa-search input-icon"></i>
-            <input type="text" id="callingSearch" placeholder="Search party, invoice, group..." oninput="debouncedRenderCallingList()" class="w-full">
+            <input type="text" id="callingSearch" placeholder="Search party, invoice, group..." aria-label="Search calling list" oninput="debouncedRenderCallingList()" class="w-full">
           </div>
-          <select id="callingSort" onchange="renderCallingList()">
+          <select id="callingSort" aria-label="Sort calling list" onchange="renderCallingList()">
             <option value="overdue">Sort: Overdue Days</option>
             <option value="aging">Sort: Aging Bucket</option>
             <option value="party">Sort: Party</option>
             <option value="amount">Sort: Amount</option>
             <option value="group">Sort: Group</option>
           </select>
-          <button class="sort-btn" id="callingSortDir" onclick="toggleCallingSort()"><i class="fa-solid fa-arrow-down-wide-short"></i></button>
+          <button class="sort-btn" id="callingSortDir" aria-label="Toggle sort direction" onclick="toggleCallingSort()"><i class="fa-solid fa-arrow-down-wide-short" aria-hidden="true"></i></button>
           <button onclick="exportCallingListExcel()" class="btn-primary text-xs whitespace-nowrap"><i class="fa-solid fa-file-excel mr-1"></i> Export Excel</button>
         </div>
         <div class="flex flex-wrap gap-1.5 mb-4 items-center">
@@ -1236,7 +1278,7 @@
             <tbody id="callingBody"></tbody>
           </table>
         </div>
-        <p class="text-center text-white/50 text-sm mt-4" id="callingEmptyMsg">No overdue items. All caught up!</p>
+        <p class="text-center text-white/70 text-sm mt-4" id="callingEmptyMsg">No overdue items. All caught up!</p>
       </div>
       </div>
     </div>
@@ -1271,7 +1313,7 @@
     <details class="mt-10 mb-4 liquid-glass border border-white/10 rounded-2xl overflow-hidden" id="guideSection">
       <summary class="p-4 md:p-5 cursor-pointer flex items-center justify-between text-sm font-bold uppercase tracking-widest text-white/70 hover:text-white transition-colors">
         <span><i class="fa-solid fa-circle-question mr-2 text-brand-highlight"></i> How This Dashboard Works</span>
-        <i class="fa-solid fa-chevron-down text-xs text-white/40"></i>
+        <i class="fa-solid fa-chevron-down text-xs text-white/60"></i>
       </summary>
       <div class="px-4 md:px-5 pb-5 text-xs md:text-sm text-white/70 leading-relaxed space-y-3">
         <p><strong class="text-white">What is Accounts Receivable (AR) Aging?</strong> AR aging categorizes unpaid invoices by how long they've been outstanding. It helps you identify which customers are paying on time and which ones need follow-up.</p>
@@ -1284,7 +1326,7 @@
           <li><strong class="text-white">Export reports</strong> (Output → CSV/PDF/Sync JSON) to share with stakeholders or archive daily snapshots.</li>
         </ol>
         <div class="py-6 flex justify-center">
-          <iframe width="560" height="315" src="https://www.youtube.com/embed/295dqkFoz-g?si=i8eOkjt9-Z30KCVl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="" class="max-w-full rounded-xl"></iframe>
+          <iframe width="560" height="315" loading="lazy" src="https://www.youtube.com/embed/295dqkFoz-g?si=i8eOkjt9-Z30KCVl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="" class="max-w-full rounded-xl"></iframe>
         </div>
         <p><strong class="text-white">Tips for better cash flow:</strong></p>
         <ul class="list-disc pl-5 space-y-1">
@@ -1366,7 +1408,7 @@
             </div>
           </div>
         </div>
-        <p class="text-white/50 text-xs pt-2 border-t border-white/5">Data source: Tally ERP. All processing happens locally in your browser — nothing is uploaded to any server.</p>
+        <p class="text-white/70 text-xs pt-2 border-t border-white/5">Data source: Tally ERP. All processing happens locally in your browser — nothing is uploaded to any server.</p>
       </div>
     </details>
 
@@ -1482,9 +1524,9 @@
       </div>
       <p class="text-sm text-white/70 mb-4">Choose which data to delete:</p>
       <div class="flex flex-col gap-2">
-        <button onclick="executeDelete('master'); closeModal('deleteDataModal')" class="btn-secondary text-sm w-full justify-start flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-white/5"><i class="fa-solid fa-book text-white/60 w-5"></i> Master Report <span class="text-xs text-white/40 ml-auto">Clears all invoices</span></button>
-        <button onclick="executeDelete('payment'); closeModal('deleteDataModal')" class="btn-secondary text-sm w-full justify-start flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-white/5"><i class="fa-solid fa-money-bill-wave text-white/60 w-5"></i> Payment Logs <span class="text-xs text-white/40 ml-auto">Resets collections</span></button>
-        <button onclick="executeDelete('calling'); closeModal('deleteDataModal')" class="btn-secondary text-sm w-full justify-start flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-white/5"><i class="fa-solid fa-phone text-white/60 w-5"></i> Calling List <span class="text-xs text-white/40 ml-auto">Clears call statuses</span></button>
+        <button onclick="executeDelete('master'); closeModal('deleteDataModal')" class="btn-secondary text-sm w-full justify-start flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-white/5"><i class="fa-solid fa-book text-white/60 w-5"></i> Master Report <span class="text-xs text-white/60 ml-auto">Clears all invoices</span></button>
+        <button onclick="executeDelete('payment'); closeModal('deleteDataModal')" class="btn-secondary text-sm w-full justify-start flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-white/5"><i class="fa-solid fa-money-bill-wave text-white/60 w-5"></i> Payment Logs <span class="text-xs text-white/60 ml-auto">Resets collections</span></button>
+        <button onclick="executeDelete('calling'); closeModal('deleteDataModal')" class="btn-secondary text-sm w-full justify-start flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-white/5"><i class="fa-solid fa-phone text-white/60 w-5"></i> Calling List <span class="text-xs text-white/60 ml-auto">Clears call statuses</span></button>
         <hr class="border-white/10 my-1">
         <button onclick="executeDelete('all'); closeModal('deleteDataModal')" class="btn-danger text-sm w-full justify-start flex items-center gap-3 px-4 py-3 rounded-xl"><i class="fa-solid fa-bomb w-5"></i> Clear Whole Dashboard <span class="text-xs text-white/60 ml-auto">Deletes everything</span></button>
       </div>
@@ -1525,11 +1567,96 @@
     // CONFIGURATION
     // ============================================================
     const DB_NAME = 'SkylimitARDb';
-    const DB_VERSION = 2;
+    const DB_VERSION = 3;
     const STORES = { invoices: 'invoices', callLogs: 'callLogs', payments: 'payments' };
+
+    // Heavy libraries are loaded only when their feature is used.
+    const LAZY_SCRIPTS = {
+      xlsx: {
+        src: 'https://cdn.sheetjs.com/xlsx-0.20.2/package/dist/xlsx.full.min.js',
+        integrity: 'sha384-gx12pQMMYnabkTgbCHqqrT65RwDnXI/f/dU2H9JUmT0KUeiMF5bf+yroQBmX0Nuk'
+      },
+      jspdf: {
+        src: 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js',
+        integrity: 'sha384-JcnsjUPPylna1s1fvi1u12X5qjY5OL56iySh75FdtrwhO/SWXgMjoVqcKyIIWOLk'
+      },
+      autotable: {
+        src: 'https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.3/dist/jspdf.plugin.autotable.min.js',
+        integrity: 'sha384-Zj5NAMJ45tB1L13yWiQlFjFjlyyeUBZTWQKktGXeW303njR3jSLmfN16iUgF8I8n'
+      }
+    };
+    const loadedScripts = {};
+    function loadScriptOnce(key) {
+      if (loadedScripts[key]) return loadedScripts[key];
+      let meta = LAZY_SCRIPTS[key];
+      loadedScripts[key] = new Promise((resolve, reject) => {
+        let s = document.createElement('script');
+        s.src = meta.src;
+        if (meta.integrity) { s.integrity = meta.integrity; s.crossOrigin = 'anonymous'; }
+        s.onload = () => resolve();
+        s.onerror = () => { delete loadedScripts[key]; reject(new Error('Failed to load ' + key)); };
+        document.head.appendChild(s);
+      });
+      return loadedScripts[key];
+    }
+    async function ensureXLSX() {
+      if (!window.XLSX) await loadScriptOnce('xlsx');
+      return window.XLSX;
+    }
+    async function ensureJsPDF() {
+      if (!window.jspdf || !window.jspdf.jsPDF) await loadScriptOnce('jspdf');
+      if (!window.jspdf || !window.jspdf.jsPDF) throw new Error('PDF library did not initialise');
+      if (!window.jspdf.jsPDF.API.autoTable) await loadScriptOnce('autotable');
+      return window.jspdf.jsPDF;
+    }
+
+    // Invoices are unique per (party, invoice number), not per invoice number alone.
+    function invoiceKey(inv) {
+      return String(inv && inv.partyName != null ? inv.partyName : '') + '\u0000' +
+        String(inv && inv.invoiceNo != null ? inv.invoiceNo : '');
+    }
+    function withInvoiceKey(inv) {
+      if (inv && !inv._key) inv._key = invoiceKey(inv);
+      return inv;
+    }
+    function findInvoice(list, invoiceNo, partyName) {
+      let rows = list || [];
+      if (partyName) {
+        let exact = rows.find(i => i.invoiceNo === invoiceNo && i.partyName === partyName);
+        if (exact) return exact;
+      }
+      return rows.find(i => i.invoiceNo === invoiceNo) || null;
+    }
+    function paymentMatchesInvoice(p, inv) {
+      if (!p || !inv) return false;
+      if (p.invoiceKey) return p.invoiceKey === (inv._key || invoiceKey(inv));
+      return p.invoiceNo === inv.invoiceNo && (!p.partyName || p.partyName === inv.partyName);
+    }
+    function paymentKey(p) {
+      let d = p.date ? new Date(p.date) : null;
+      let day = d && !isNaN(d) ? d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0') : '';
+      return [p.invoiceKey || (p.partyName || '') + '\u0000' + (p.invoiceNo || ''), day, Number(p.amount || 0).toFixed(2), (p.remark || '').trim().toLowerCase()].join('|');
+    }
+
+    // Defensive: a meta CSP cannot stop framing, so break out or warn.
+    (function () {
+      if (window.top === window.self) return;
+      try {
+        window.top.location.href = window.self.location.href;
+      } catch (e) {
+        document.addEventListener('DOMContentLoaded', function () {
+          let warning = document.createElement('div');
+          warning.setAttribute('role', 'alert');
+          warning.style.cssText = 'position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:24px;background:#000;color:#fff;font-family:sans-serif;text-align:center';
+          warning.textContent = 'This dashboard cannot be embedded in another site. Open it directly to continue.';
+          document.body.appendChild(warning);
+        });
+      }
+    })();
 
     function setupChartDefaults() {
       // Register datalabels plugin globally if available
+      if (typeof Chart === 'undefined') return;
       if (typeof ChartDataLabels !== 'undefined') {
         try { Chart.register(ChartDataLabels); } catch(e) { console.warn('DataLabels plugin registration failed:', e); }
       }
@@ -1550,10 +1677,41 @@
     const AGING_BUCKET_RANGES = [
       { min: 0, max: 30 },
       { min: 31, max: 60 },
-      { min: 61, max: 90 },
-      { min: 91, max: Infinity }
+      { min: 61, max: 89 },
+      { min: 90, max: Infinity }
     ];
+    // Provision rates used by the "Bad Debt Risk" estimate. Documented, not hidden magic numbers.
+    const BAD_DEBT_PROVISION_RATES = [0, 0.05, 0.15, 0.40];
     const AGING_BUCKET_COLORS = ['#22c55e', '#eab308', '#f97316', '#ef4444'];
+
+    // Call statuses are ranked so bulk imports keep the most informative value,
+    // instead of whichever row happened to be last.
+    const CALL_STATUS_RANK = {
+      'Not Called': 1,
+      'Unreachable': 2,
+      'Disputed Bill': 3,
+      'Follow-up': 4,
+      'Completed': 5,
+      'Spoke to Client': 5,
+      'PTP - Promise to Pay': 5
+    };
+    function callStatusRank(status) {
+      if (CALL_STATUS_RANK[status] != null) return CALL_STATUS_RANK[status];
+      return status ? 2 : 1; // unknown but non-empty statuses outrank "Not Called"
+    }
+    function pickCallStatus(a, b) {
+      return callStatusRank(b) > callStatusRank(a) ? b : a;
+    }
+    // Single source of truth for the Calling List tab, its badge, KPI and export.
+    function buildCallingList(invoices, callLogs) {
+      let logMap = callLogs instanceof Map ? callLogs : new Map((callLogs || []).map(l => [l.partyName, l]));
+      return (invoices || []).filter(inv => {
+        if (inv.status === 'Paid' || !(inv.pendingAmount > 0)) return false;
+        if (inv._overdueDays > 30) return true;
+        let log = logMap.get(inv.partyName);
+        return !!log && log.currentStatus && log.currentStatus !== 'Not Called';
+      });
+    }
 
     let db = null;
     let currentCallingSubFilter = '__all';
@@ -1573,19 +1731,43 @@
         const req = indexedDB.open(DB_NAME, DB_VERSION);
         req.onupgradeneeded = (e) => {
           const d = e.target.result;
-          if (!d.objectStoreNames.contains(STORES.invoices)) {
-            const s = d.createObjectStore(STORES.invoices, { keyPath: 'invoiceNo' });
+          const tx = e.target.transaction;
+          const hadInvoices = d.objectStoreNames.contains(STORES.invoices);
+
+          function createInvoiceStore() {
+            const s = d.createObjectStore(STORES.invoices, { keyPath: '_key' });
+            s.createIndex('invoiceNo', 'invoiceNo', { unique: false });
             s.createIndex('partyName', 'partyName', { unique: false });
             s.createIndex('groupName', 'groupName', { unique: false });
             s.createIndex('status', 'status', { unique: false });
+            return s;
           }
+
+          if (hadInvoices && e.oldVersion < 3) {
+            // Migrate from invoiceNo keyPath to the composite (party, invoiceNo) key.
+            const oldStore = tx.objectStore(STORES.invoices);
+            const allReq = oldStore.getAll();
+            allReq.onsuccess = () => {
+              const oldRows = allReq.result || [];
+              d.deleteObjectStore(STORES.invoices);
+              const s = createInvoiceStore();
+              oldRows.forEach(r => { r._key = invoiceKey(r); s.put(r); });
+            };
+          } else if (!hadInvoices) {
+            createInvoiceStore();
+          }
+
           if (!d.objectStoreNames.contains(STORES.callLogs)) {
-            const s = d.createObjectStore(STORES.callLogs, { keyPath: 'partyName' });
+            d.createObjectStore(STORES.callLogs, { keyPath: 'partyName' });
           }
           if (!d.objectStoreNames.contains(STORES.payments)) {
             const s = d.createObjectStore(STORES.payments, { keyPath: 'id', autoIncrement: true });
             s.createIndex('invoiceNo', 'invoiceNo', { unique: false });
             s.createIndex('partyName', 'partyName', { unique: false });
+            s.createIndex('invoiceKey', 'invoiceKey', { unique: false });
+          } else if (e.oldVersion < 3) {
+            const ps = tx.objectStore(STORES.payments);
+            if (!ps.indexNames.contains('invoiceKey')) ps.createIndex('invoiceKey', 'invoiceKey', { unique: false });
           }
         };
         req.onsuccess = (e) => { db = e.target.result;
@@ -1598,10 +1780,28 @@
       return new Promise((resolve, reject) => {
         const tx = db.transaction(storeName, 'readwrite');
         const store = tx.objectStore(storeName);
-        const req = Array.isArray(data) ? data.map(d => store.put(d)) : store.put(data);
-        tx.oncomplete = () => resolve();
+        const writeOne = (d) => {
+          if (storeName === STORES.invoices) withInvoiceKey(d);
+          return store.put(d);
+        };
+        if (Array.isArray(data)) data.forEach(writeOne); else writeOne(data);
+        tx.oncomplete = () => { notifyDbChanged(); resolve(); };
         tx.onerror = (e) => reject(e.target.error);
+        tx.onabort = (e) => reject(e.target.error || new Error('Transaction aborted'));
       });
+    }
+
+    // Keep other open tabs in sync without a server.
+    let crossTabChannel = null;
+    function notifyDbChanged() {
+      try { if (crossTabChannel) crossTabChannel.postMessage('changed'); } catch (e) { /* ignore */ }
+    }
+    function setupCrossTabSync() {
+      if (!('BroadcastChannel' in window)) return;
+      try {
+        crossTabChannel = new BroadcastChannel('skylimit-ardb');
+        crossTabChannel.onmessage = () => { refreshDashboard(false); };
+      } catch (e) { crossTabChannel = null; }
     }
 
     function dbReadAll(storeName) {
@@ -1628,8 +1828,8 @@
       return new Promise((resolve, reject) => {
         const tx = db.transaction(storeName, 'readwrite');
         const store = tx.objectStore(storeName);
-        const req = store.delete(key);
-        tx.oncomplete = () => resolve();
+        store.delete(key);
+        tx.oncomplete = () => { notifyDbChanged(); resolve(); };
         tx.onerror = (e) => reject(e.target.error);
       });
     }
@@ -1638,8 +1838,8 @@
       return new Promise((resolve, reject) => {
         const tx = db.transaction(storeName, 'readwrite');
         const store = tx.objectStore(storeName);
-        const req = store.clear();
-        tx.oncomplete = () => resolve();
+        store.clear();
+        tx.oncomplete = () => { notifyDbChanged(); resolve(); };
         tx.onerror = (e) => reject(e.target.error);
       });
     }
@@ -1648,14 +1848,25 @@
     // DATE & CURRENCY UTILITIES
     // ============================================================
     function parseCurrency(str) {
-      if (!str) return 0;
+      if (str === null || str === undefined || str === '') return 0;
+      if (typeof str === 'number') return isFinite(str) ? str : 0;
       let s = String(str).trim();
-      // Remove Dr/Cr suffix
-      s = s.replace(/\s*(Dr|Cr)\s*$/i, '');
-      // Remove commas, spaces, currency symbols
-      s = s.replace(/[₹,\s]/g, '');
+      if (!s) return 0;
+      let negative = false;
+      // Accounting negatives: (1,234.00)
+      if (/^\(.*\)$/.test(s)) { negative = true; s = s.slice(1, -1); }
+      // Currency words/symbols, Dr/Cr suffixes, thousands separators, whitespace
+      s = s.replace(/[₹$€£¥]/g, '')
+        .replace(/\b(?:Rs|INR|USD|EUR|GBP|AED)\.?\s*/gi, '')
+        .replace(/\s*(Dr|Cr)\s*$/i, '')
+        .replace(/,/g, '')
+        .replace(/\s/g, '');
+      if (/-$/.test(s)) { negative = true; s = s.replace(/-$/, ''); }
+      if (/^-/.test(s)) { negative = true; s = s.replace(/^-/, ''); }
       let v = parseFloat(s);
-      return isNaN(v) ? 0 : Math.abs(v);
+      if (!isFinite(v)) return 0;
+      v = Math.abs(v);
+      return negative ? -v : v;
     }
 
     function fmtCurrency(v) {
@@ -1702,6 +1913,29 @@
       return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
     }
 
+    // Local-date helpers: avoid the UTC off-by-one that toISOString() causes in IST.
+    function toDateInputValue(value) {
+      if (!value) return '';
+      let d = value instanceof Date ? value : new Date(value);
+      if (isNaN(d)) return '';
+      return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    }
+    function parseDateInput(value) {
+      if (!value) return null;
+      let parts = String(value).split('-');
+      if (parts.length !== 3) return null;
+      let y = parseInt(parts[0], 10), mo = parseInt(parts[1], 10), day = parseInt(parts[2], 10);
+      let d = new Date(y, mo - 1, day);
+      // Reject impossible dates such as 2026-02-31, which Date() would roll over.
+      if (isNaN(d) || d.getFullYear() !== y || d.getMonth() !== mo - 1 || d.getDate() !== day) return null;
+      return d;
+    }
+
+    // Safe for single-quoted inline-handler arguments. decodeURIComponent() restores the value.
+    function encodeArg(value) {
+      return encodeURIComponent(String(value == null ? '' : value)).replace(/'/g, '%27');
+    }
+
     function htmlEscape(str) {
       if (!str) return '';
       return String(str).replace(/[&<>"']/g, function(m) {
@@ -1715,6 +1949,17 @@
       return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2,
         '0') + ' ' +
         String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+    }
+
+    // Spreadsheet formula-injection guard for CSV/Excel cell values.
+    function sanitizeCsvCell(value) {
+      if (typeof value === 'string' && /^[=+\-@\t\r]/.test(value)) return "'" + value;
+      return value;
+    }
+
+    // jsPDF's built-in fonts are WinAnsi and do not include the rupee sign.
+    function pdfCurrency(value) {
+      return 'Rs. ' + Number(value || 0).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     }
 
     function fmtDate(d) {
@@ -1768,7 +2013,10 @@
       let colPending = findCol(['Pending Amount', 'Outstanding Amount', 'Outstanding_Amount']);
       let colGroup = findCol(['Source Sheet', 'Source_Sheet']);
       let colStatus = findCol(['Status', ' Status']);
-      let colRemarks = findCol(['Remarks']);
+      let colRemarks = findCol(['Remarks', 'Remark', 'Narration']);
+      let colRisk = findCol(['Risk Level', 'Risk_Level', 'Risk']);
+      let colOverdue = findCol(['Days Overdue', 'Overdue Days', 'Overdue']);
+      let colBucket = findCol(['Aging Bucket', 'Bucket']);
 
       let invoices = [];
       for (let row of rows) {
@@ -1787,24 +2035,32 @@
         let rawStatus = colStatus ? (row[colStatus] || '').toString().trim() : '';
 
         let paidAmount = parseCurrency(paidStr);
-        let originalAmt = parseCurrency(amtStr);
+        let originalAmt = Math.max(0, parseCurrency(amtStr));
         let pending = String(pendingStr).trim() !== '' ? parseCurrency(pendingStr) : originalAmt;
+        pending = Math.max(0, pending);
         let status = (rawStatus.toUpperCase() === 'PAID' || (paidAmount > 0 && pending <= 0)) ? 'Paid' : 'Unpaid';
+        let sourceOverdue = colOverdue ? parseInt(String(row[colOverdue] || '').replace(/[^0-9.-]/g, ''), 10) : NaN;
 
-        invoices.push({
+        let invoice = {
           invoiceNo: invNo,
           partyName: partyName || 'Unknown',
           groupName: groupName,
           invoiceDate: invDate || new Date(),
-          dueDate: dueDate || new Date(),
+          dueDate: dueDate || null,
           originalAmount: originalAmt || pending,
           pendingAmount: pending,
           initialPendingAmount: pending,
           status: status,
-          isManuallyPaid: status === 'Paid',
+          isManuallyPaid: false,
+          remarks: colRemarks ? String(row[colRemarks] || '').trim() : '',
+          riskLevel: colRisk ? String(row[colRisk] || '').trim() : '',
+          sourceOverdueDays: isNaN(sourceOverdue) ? null : sourceOverdue,
+          sourceAgingBucket: colBucket ? String(row[colBucket] || '').trim() : '',
           phone: '',
           email: ''
-        });
+        };
+        invoice._key = invoiceKey(invoice);
+        invoices.push(invoice);
       }
       if (invoices.length === 0) throw new Error('No valid invoice rows found in Master Report');
       return invoices;
@@ -1918,6 +2174,9 @@
         if (plain) iNewRem = plain.idx;
       }
 
+      // Preserve every remark-like column, not just the first Previous/New pair.
+      let remarkCols = allRemCols.map(r => ({ idx: r.idx, header: r.header, isNew: r.isNew }));
+
       let items = [];
       for (let row of dataRows) {
         let invNo = iInv !== -1 ? String(row[iInv] || '').trim() : '';
@@ -1937,19 +2196,23 @@
         else if (callStatus === 'Pending' || callStatus === 'New') callStatus = 'Not Called';
         else if (callStatus === '') callStatus = 'Not Called';
         let newRemark = iNewRem !== -1 ? String(row[iNewRem] || '').trim() : '';
+        let remarkParts = remarkCols
+          .map(r => ({ header: r.header, text: String(row[r.idx] || '').trim() }))
+          .filter(r => r.text);
 
         items.push({
           invoiceNo: invNo,
           partyName: custName || 'Unknown',
           invoiceDate: invDate,
           dueDate: dueDate,
-          pendingAmount: amt,
+          pendingAmount: Math.max(0, amt),
           overdueDays: overdueDays,
           agingBucket: bucket,
           status: status,
           previousRemarks: prevRemarks,
           callStatus: callStatus,
-          newRemark: newRemark
+          newRemark: newRemark,
+          remarkParts: remarkParts
         });
       }
       if (items.length === 0) throw new Error('No valid invoice rows found in Calling List');
@@ -1960,12 +2223,23 @@
     // DATA PROCESSOR
     // ============================================================
     function enrichInvoice(inv) {
+      let hasDue = inv.dueDate && !isNaN(new Date(inv.dueDate));
+      let hasSourceDays = Number.isFinite(inv.sourceOverdueDays);
       let overdue = calcOverdueDays(inv.dueDate);
       let ageDays = calcAgeDays(inv);
+      // If the source report has no usable due date, trust its Days Overdue column.
+      if (!hasDue && hasSourceDays) {
+        overdue = Math.max(0, inv.sourceOverdueDays);
+        if (ageBasis === 'dueDate') ageDays = overdue;
+      }
+      let bucket = getAgingBucketLabel(ageDays);
+      if (!hasDue && inv.sourceAgingBucket && AGING_BUCKET_LABELS.indexOf(inv.sourceAgingBucket) !== -1) {
+        bucket = inv.sourceAgingBucket;
+      }
       return Object.assign({}, inv, {
         _overdueDays: overdue,
         _ageDays: ageDays,
-        _agingBucket: getAgingBucketLabel(ageDays)
+        _agingBucket: bucket
       });
     }
 
@@ -2006,7 +2280,7 @@
     function computeAggregations(invoices, payments) {
       let totalOutstanding = 0;
       let totalOriginalAmount = 0;
-      let totalCollected = 0;
+      let sourcePaidNotRecorded = 0;
       let totalInvoiceCount = invoices.length;
       let totalPaidCount = 0;
       let pendingCount = 0;
@@ -2017,19 +2291,24 @@
       let groupMap = {};
       let groupOutstanding = {};
       let group90Plus = {};
-      let partySet = new Set();
+      let allParties = new Set();
       let partyExposure = {};
       let partyOverdueDays = {};
       let partyInvoiceCount = {};
       let callingListCount = 0;
 
+      let recorded = payments || [];
+      let recordedTotal = recorded.reduce((s, p) => s + (p.amount || 0), 0);
+      let recordedKeys = new Set(recorded.filter(p => p.invoiceKey).map(p => p.invoiceKey));
+      let recordedNoParty = new Set(recorded.filter(p => !p.invoiceKey).map(p => p.partyName + '\u0000' + p.invoiceNo));
+
       for (let inv of invoices) {
         let e = enrichInvoice(inv);
         totalOriginalAmount += e.originalAmount;
+        allParties.add(e.partyName);
         if (e.status !== 'Paid') {
           totalOutstanding += e.pendingAmount;
           pendingCount++;
-          partySet.add(e.partyName);
           if (e._overdueDays > 0) {
             overdueCount++;
             totalOverdueDays += e._overdueDays;
@@ -2045,24 +2324,33 @@
           }
         } else {
           totalPaidCount++;
-          totalCollected += e.originalAmount;
+          // Count a source-paid invoice only when no explicit payment record exists,
+          // so Total Collected never double-counts.
+          let hasRecorded = recordedKeys.has(e._key) ||
+            recordedNoParty.has(e.partyName + '\u0000' + e.invoiceNo);
+          if (!hasRecorded) sourcePaidNotRecorded += e.originalAmount;
         }
         groupMap[e.groupName] = (groupMap[e.groupName] || 0) + 1;
       }
 
-      let dso = totalOriginalAmount > 0 ? Math.round((totalOutstanding / totalOriginalAmount) * 365) : 0;
+      let totalCollected = recordedTotal + sourcePaidNotRecorded;
+
+      // DSO = (AR / credit sales) × period length. Use the invoice date span when meaningful.
+      let dates = invoices.map(i => new Date(i.invoiceDate)).filter(d => !isNaN(d)).sort((a, b) => a - b);
+      let spanDays = dates.length > 1 ? Math.round((dates[dates.length - 1] - dates[0]) / 86400000) : 365;
+      let periodDays = spanDays >= 30 ? Math.min(365, spanDays) : 365;
+      let dso = totalOriginalAmount > 0 ? Math.round((totalOutstanding / totalOriginalAmount) * periodDays) : 0;
       let cei = (totalOutstanding + totalCollected) > 0 ? Math.round((totalCollected / (totalOutstanding + totalCollected)) * 100) : 0;
       let add = overdueCount > 0 ? Math.round(totalOverdueDays / overdueCount) : 0;
       let delRatio90 = totalOutstanding > 0 ? parseFloat(((agingBuckets['90+ Days'] || 0) / totalOutstanding * 100).toFixed(1)) : 0;
-      let badDebt = (agingBuckets['Current (0-30d)'] || 0) * 0.01 + (agingBuckets['31-60 Days'] || 0) * 0.10 + (agingBuckets['61-90 Days'] || 0) * 0.25 + (agingBuckets['90+ Days'] || 0) * 0.50;
+      let badDebt = AGING_BUCKET_LABELS.reduce((sum, label, i) => sum + (agingBuckets[label] || 0) * BAD_DEBT_PROVISION_RATES[i], 0);
 
+      // "Top Overdue Parties" must actually be overdue, ranked by days overdue.
       let sortedExposure = Object.entries(partyExposure)
         .map(([name, amt]) => ({ name, amount: amt, maxDays: partyOverdueDays[name] || 0, count: partyInvoiceCount[name] || 1 }))
-        .sort((a, b) => b.amount - a.amount);
+        .filter(d => d.maxDays > 0)
+        .sort((a, b) => b.maxDays - a.maxDays || b.amount - a.amount);
 
-      if (payments && payments.length > 0) {
-        totalCollected = payments.reduce((s, p) => s + (p.amount || 0), 0);
-      }
       return {
         totalOutstanding,
         totalOriginalAmount,
@@ -2070,7 +2358,7 @@
         totalInvoiceCount,
         totalPaidCount,
         pendingCount,
-        totalParties: partySet.size,
+        totalParties: allParties.size,
         overduePct: overdueCount > 0 ? (overdueCount / (invoices.filter(i => i.status !== 'Paid').length || 1)) * 100 : 0,
         avgOverdueDays: overdueCount > 0 ? Math.round(totalOverdueDays / overdueCount) : 0,
         callingListCount,
@@ -2090,26 +2378,95 @@
     // ============================================================
     // TOAST & MODAL HELPERS
     // ============================================================
+    let toastTimer = null;
+    let lastFocusedElement = null;
     function showToast(msg, isError) {
       let el = document.getElementById('toast');
+      if (!el) return;
+      clearTimeout(toastTimer);
       el.textContent = msg;
       el.className = 'toast' + (isError ? ' error' : '');
       el.style.display = 'block';
-      setTimeout(() => { el.style.display = 'none'; }, 3500);
+      toastTimer = setTimeout(() => { el.style.display = 'none'; }, 3500);
+    }
+
+    function openModal(id) {
+      let el = document.getElementById(id);
+      if (!el) return;
+      lastFocusedElement = document.activeElement;
+      el.classList.add('active');
+      el.setAttribute('aria-hidden', 'false');
+      setTimeout(() => {
+        let focusable = el.querySelector('input:not([type="hidden"]), select, textarea, button, [href], [tabindex]:not([tabindex="-1"])');
+        if (focusable) focusable.focus();
+      }, 30);
     }
 
     function closeModal(id) {
-      document.getElementById(id).classList.remove('active');
+      let el = document.getElementById(id);
+      if (!el) return;
+      el.classList.remove('active');
+      el.setAttribute('aria-hidden', 'true');
+      if (id === 'previewModal') {
+        pendingImportBytes = null;
+        pendingImportMode = null;
+        pendingFileName = '';
+      }
+      if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+        lastFocusedElement.focus();
+        lastFocusedElement = null;
+      }
+    }
+
+    // Dialog semantics, Escape to close, and a simple focus trap.
+    function enhanceDialogs() {
+      document.querySelectorAll('.modal-overlay').forEach((overlay, i) => {
+        let box = overlay.querySelector('.modal-box');
+        if (!box) return;
+        box.setAttribute('role', 'dialog');
+        box.setAttribute('aria-modal', 'true');
+        let heading = box.querySelector('h3');
+        if (heading) {
+          if (!heading.id) heading.id = 'dialogTitle' + i;
+          box.setAttribute('aria-labelledby', heading.id);
+        }
+        overlay.setAttribute('aria-hidden', 'true');
+      });
+      document.addEventListener('keydown', function (e) {
+        let open = Array.prototype.slice.call(document.querySelectorAll('.modal-overlay.active'));
+        if (open.length === 0) return;
+        let top = open[open.length - 1];
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          let id = top.id;
+          closeModal(id);
+          return;
+        }
+        if (e.key === 'Tab') {
+          let nodes = top.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]):not([type="hidden"]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])');
+          if (nodes.length === 0) return;
+          let first = nodes[0], last = nodes[nodes.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      });
     }
 
     function toggleDropdown(id) {
       let dd = document.getElementById(id);
       if (!dd) return;
-      dd.style.display = dd.style.display === 'block' ? 'none' : 'block';
+      let open = dd.style.display === 'block';
+      dd.style.display = open ? 'none' : 'block';
+      let btn = dd.parentNode ? dd.parentNode.querySelector('button') : null;
+      if (btn) btn.setAttribute('aria-expanded', open ? 'false' : 'true');
     }
     function closeDropdown(id) {
       let dd = document.getElementById(id);
-      if (dd) dd.style.display = 'none';
+      if (dd) {
+        dd.style.display = 'none';
+        let btn = dd.parentNode ? dd.parentNode.querySelector('button') : null;
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      }
     }
     // Close dropdowns on outside click
     document.addEventListener('click', function(e) {
@@ -2163,20 +2520,27 @@
         hint.textContent = 'Supports .json sync files';
         input.accept = '.json';
       }
-      document.getElementById('uploadModal').classList.add('active');
+      openModal('uploadModal');
     }
 
     function showClearModal() {
       document.getElementById('deleteConfirmInput').value = '';
       document.getElementById('deleteConfirmBtn').disabled = true;
-      document.getElementById('clearModal').classList.add('active');
+      openModal('clearModal');
     }
 
     function showDeleteDataModal() {
-      document.getElementById('deleteDataModal').classList.add('active');
+      openModal('deleteDataModal');
     }
 
     async function executeDelete(mode) {
+      let prompts = {
+        all: 'Delete ALL dashboard data (invoices, payments, and call logs)? This cannot be undone.',
+        master: 'Delete ALL invoices? Payment logs and call history will be kept.',
+        payment: 'Delete all payment records? Invoice balances will be restored to their imported values.',
+        calling: 'Delete all call statuses and remarks? Invoices and payments will be kept.'
+      };
+      if (!confirm(prompts[mode] || 'Delete this data?')) return;
       try {
         if (mode === 'all') {
           await dbClear(STORES.invoices);
@@ -2184,21 +2548,26 @@
           await dbClear(STORES.payments);
           showToast('All dashboard data cleared.');
         } else if (mode === 'master') {
+          // Keep call history: it is party-level, not invoice-level.
           await dbClear(STORES.invoices);
-          await dbClear(STORES.callLogs);
-          showToast('Master Report & call records cleared.');
+          showToast('Invoices cleared. Payment logs and call history were kept.');
         } else if (mode === 'payment') {
+          let payments = await dbReadAll(STORES.payments);
+          let paidRefs = new Set(payments.map(p => p.invoiceKey || (p.partyName + '\u0000' + p.invoiceNo)));
           await dbClear(STORES.payments);
           let invoices = await dbReadAll(STORES.invoices);
           let resets = [];
           for (let inv of invoices) {
-            inv.pendingAmount = inv.initialPendingAmount || inv.originalAmount;
-            inv.status = 'Unpaid';
+            // Only reset invoices that actually had recorded payments. Source-paid
+            // invoices must stay paid rather than being reopened.
+            if (!paidRefs.has(inv._key) && !paidRefs.has(inv.partyName + '\u0000' + inv.invoiceNo)) continue;
+            inv.pendingAmount = Math.max(0, inv.initialPendingAmount != null ? inv.initialPendingAmount : (inv.originalAmount || 0));
+            inv.status = inv.pendingAmount <= 0 ? 'Paid' : 'Unpaid';
             inv.isManuallyPaid = false;
             resets.push(inv);
           }
           await dbWrite(STORES.invoices, resets);
-          showToast('Payment records cleared.');
+          showToast('Payment records cleared for ' + resets.length + ' invoice(s).');
         } else if (mode === 'calling') {
           await dbClear(STORES.callLogs);
           showToast('Calling list cleared.');
@@ -2235,13 +2604,16 @@
       return { headers, sampleRows, totalRows };
     }
 
-    function showFilePreview(mode, bytes, fileName) {
+    async function showFilePreview(mode, bytes, fileName) {
       pendingImportBytes = bytes;
       pendingImportMode = mode;
       pendingFileName = fileName;
 
       let raw;
-      try { raw = getRawPreviewData(bytes); } catch (e) {
+      try {
+        await ensureXLSX();
+        raw = getRawPreviewData(bytes);
+      } catch (e) {
         showToast('Could not read file for preview: ' + e.message, true);
         return;
       }
@@ -2272,15 +2644,15 @@
       let html = `
         <div class="grid grid-cols-2 md:grid-cols-3 gap-3 mb-4 text-sm">
           <div class="bg-white/5 rounded-lg p-3 border border-white/5">
-            <p class="text-[10px] uppercase tracking-widest text-white/50">File</p>
+            <p class="text-[10px] uppercase tracking-widest text-white/70">File</p>
             <p class="font-semibold truncate">${htmlEscape(fileName)}</p>
           </div>
           <div class="bg-white/5 rounded-lg p-3 border border-white/5">
-            <p class="text-[10px] uppercase tracking-widest text-white/50">Type</p>
+            <p class="text-[10px] uppercase tracking-widest text-white/70">Type</p>
             <p class="font-semibold">${modeLabel}</p>
           </div>
           <div class="bg-white/5 rounded-lg p-3 border border-white/5">
-            <p class="text-[10px] uppercase tracking-widest text-white/50">Rows / Columns</p>
+            <p class="text-[10px] uppercase tracking-widest text-white/70">Rows / Columns</p>
             <p class="font-semibold">${raw.totalRows} rows / ${hCount} columns</p>
           </div>
         </div>`;
@@ -2295,7 +2667,7 @@
           ${raw.headers.map(h => `<span class="text-xs px-2.5 py-1 rounded-full bg-white/5 border border-white/10">${htmlEscape(h)}</span>`).join('')}
         </div>
         <div class="text-xs text-white/60 mb-2 font-bold uppercase tracking-wider">
-          Preview <span class="text-white/50 font-normal normal-case">(first ${raw.sampleRows.length} of ${raw.totalRows} rows)</span>
+          Preview <span class="text-white/70 font-normal normal-case">(first ${raw.sampleRows.length} of ${raw.totalRows} rows)</span>
         </div>
         <div class="overflow-x-auto max-h-[260px] overflow-y-auto border border-white/10 rounded-xl">
           <table class="text-xs w-full">
@@ -2303,21 +2675,21 @@
               <tr>${raw.headers.map(h => `<th class="px-3 py-2 whitespace-nowrap">${htmlEscape(h)}</th>`).join('')}</tr>
             </thead>
             <tbody>
-              ${raw.sampleRows.length === 0 ? '<tr><td colspan="' + hCount + '" class="text-center text-white/40 px-3 py-4">No data rows</td></tr>' :
+              ${raw.sampleRows.length === 0 ? '<tr><td colspan="' + hCount + '" class="text-center text-white/60 px-3 py-4">No data rows</td></tr>' :
                 raw.sampleRows.map(row =>
                   `<tr>${raw.headers.map((h, ci) => `<td class="px-3 py-1.5 whitespace-nowrap max-w-[200px] truncate">${htmlEscape(String(row[ci] !== undefined ? row[ci] : ''))}</td>`).join('')}</tr>`
                 ).join('')}
-              ${raw.totalRows > raw.sampleRows.length ? `<tr><td colspan="${hCount}" class="text-center text-white/40 px-3 py-3 italic border-t border-white/5">… ${raw.totalRows - raw.sampleRows.length} more row(s) — only preview shown</td></tr>` : ''}
+              ${raw.totalRows > raw.sampleRows.length ? `<tr><td colspan="${hCount}" class="text-center text-white/60 px-3 py-3 italic border-t border-white/5">… ${raw.totalRows - raw.sampleRows.length} more row(s) — only preview shown</td></tr>` : ''}
             </tbody>
           </table>
         </div>`;
 
       document.getElementById('previewContent').innerHTML = html;
-      document.getElementById('previewModal').classList.add('active');
+      openModal('previewModal');
     }
 
     function closePreviewModal() {
-      document.getElementById('previewModal').classList.remove('active');
+      closeModal('previewModal');
       pendingImportBytes = null;
       pendingImportMode = null;
       pendingFileName = '';
@@ -2377,29 +2749,56 @@
     // EXCEL DATE PARSER (shared)
     // ============================================================
     function parseExcelDate(val) {
-      if (!val) return null;
-      if (val instanceof Date && !isNaN(val)) {
-        // Add 12h to avoid XLSX near-midnight timezone artifacts (~10s offset from IST)
-        let adj = new Date(val.getTime() + 12 * 60 * 60 * 1000);
-        return new Date(adj.getFullYear(), adj.getMonth(), adj.getDate());
+      if (val === null || val === undefined || val === '') return null;
+      if (val instanceof Date) {
+        if (isNaN(val)) return null;
+        // SheetJS builds date cells as local-time midnight; use local components.
+        return new Date(val.getFullYear(), val.getMonth(), val.getDate());
       }
-      if (typeof val === 'number') {
-        let d = new Date(1899, 11, 30);
-        d.setDate(d.getDate() + val);
-        let adj = new Date(d.getTime() + 12 * 60 * 60 * 1000);
-        return new Date(adj.getFullYear(), adj.getMonth(), adj.getDate());
+      if (typeof val === 'number' && isFinite(val)) {
+        let d = new Date(Date.UTC(1899, 11, 30) + Math.round(val * 86400000));
+        return new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
       }
       let str = String(val).trim();
       if (!str) return null;
-      if (/^\d{4}-\d{2}-\d{2}$/.test(str)) {
-        let parts = str.split('-');
-        return new Date(parseInt(parts[0]), parseInt(parts[1]) - 1, parseInt(parts[2]));
+
+      // ISO / unambiguous year-first: 2026-05-13, 2026/05/13
+      let m = str.match(/^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})(?:[T\s](.*))?$/);
+      if (m) {
+        // A full timestamp (e.g. JSON-serialised local midnight) must be converted
+        // to local date parts, otherwise IST dates shift back one day.
+        if (m[4] !== undefined) {
+          let dt = new Date(str);
+          if (!isNaN(dt)) return new Date(dt.getFullYear(), dt.getMonth(), dt.getDate());
+        }
+        let y = +m[1], mo = +m[2], day = +m[3];
+        let d = new Date(y, mo - 1, day);
+        return (d.getFullYear() === y && d.getMonth() === mo - 1 && d.getDate() === day) ? d : null;
       }
-      let parts = str.split(/[-\/.]/);
-      if (parts.length === 3) {
-        let y = parseInt(parts[2]), m = parseInt(parts[1]) - 1, day = parseInt(parts[0]);
+
+      // Day/month/year or month/day/year. Prefer day-first (Indian convention),
+      // unless the first component cannot be a day or the second cannot be a month.
+      m = str.match(/^(\d{1,2})[-/.](\d{1,2})[-/.](\d{2,4})$/);
+      if (m) {
+        let a = +m[1], b = +m[2], y = +m[3];
         if (y < 100) y += 2000;
-        return new Date(y, m, day);
+        let day, month;
+        if (a > 12 && b <= 12) { day = a; month = b; }
+        else if (b > 12 && a <= 12) { day = b; month = a; }
+        else { day = a; month = b; }
+        let d = new Date(y, month - 1, day);
+        if (d.getFullYear() === y && d.getMonth() === month - 1 && d.getDate() === day) return d;
+        // If the preferred interpretation is impossible, try the other one.
+        let d2 = new Date(y, a - 1, b);
+        if (d2.getFullYear() === y && d2.getMonth() === a - 1 && d2.getDate() === b) return d2;
+        return null;
+      }
+
+      // Textual dates such as "13 May 2026"
+      let parsed = Date.parse(str);
+      if (!isNaN(parsed)) {
+        let d = new Date(parsed);
+        return new Date(d.getFullYear(), d.getMonth(), d.getDate());
       }
       return null;
     }
@@ -2410,7 +2809,7 @@
     async function processMasterReportUpload(bytes) {
       showToast('Parsing Master Report...');
       let parsed;
-      try { parsed = parseMasterReport(bytes); } catch (err) {
+      try { await ensureXLSX(); parsed = parseMasterReport(bytes); } catch (err) {
         showToast('Master Report parse error: ' + err.message, true);
         return;
       }
@@ -2418,28 +2817,39 @@
 
       let imported = 0, skipped = 0, updated = 0;
       let existingAll = await dbReadAll(STORES.invoices);
-      let existingMap = new Map(existingAll.map(i => [i.invoiceNo, i]));
+      let existingMap = new Map(existingAll.map(i => [i._key || invoiceKey(i), i]));
       let toWrite = [];
+      let touchedKeys = [];
       for (let inv of parsed) {
-        let existing = existingMap.get(inv.invoiceNo);
+        let key = inv._key || invoiceKey(inv);
+        let existing = existingMap.get(key);
         if (!existing) {
           toWrite.push(inv);
+          touchedKeys.push(key);
           imported++;
         } else if (existing.isManuallyPaid) {
           skipped++;
         } else {
-          existing.pendingAmount = inv.pendingAmount;
-          existing.initialPendingAmount = inv.pendingAmount;
-          existing.originalAmount = inv.originalAmount;
-          existing.dueDate = inv.dueDate;
-          existing.invoiceDate = inv.invoiceDate;
-          existing.groupName = inv.groupName;
-          existing.status = inv.status;
+          // Preserve the original opening balance. Re-importing a report that already
+          // reflects payments must not make recalculation subtract them twice.
+          if (existing.initialPendingAmount === undefined || existing.initialPendingAmount === null) {
+            existing.initialPendingAmount = existing.pendingAmount != null ? existing.pendingAmount : inv.pendingAmount;
+          }
+          existing.originalAmount = inv.originalAmount || existing.originalAmount;
+          existing.dueDate = inv.dueDate || existing.dueDate;
+          existing.invoiceDate = inv.invoiceDate || existing.invoiceDate;
+          existing.groupName = inv.groupName || existing.groupName;
+          existing.remarks = inv.remarks || existing.remarks;
+          existing.riskLevel = inv.riskLevel || existing.riskLevel;
+          existing.sourceOverdueDays = inv.sourceOverdueDays != null ? inv.sourceOverdueDays : existing.sourceOverdueDays;
+          existing.sourceAgingBucket = inv.sourceAgingBucket || existing.sourceAgingBucket;
           toWrite.push(existing);
+          touchedKeys.push(key);
           updated++;
         }
       }
       await dbWrite(STORES.invoices, toWrite);
+      if (touchedKeys.length > 0) await recalculateInvoices(touchedKeys);
       showToast(`Master Report: ${imported} new, ${updated} updated, ${skipped} skipped (manually paid)`);
       await refreshDashboard();
     }
@@ -2450,41 +2860,51 @@
     async function processPaymentLogsUpload(bytes) {
       showToast('Processing Payment Logs...');
       let pmts;
-      try { pmts = parsePaymentLogs(bytes); } catch (err) {
+      try { await ensureXLSX(); pmts = parsePaymentLogs(bytes); } catch (err) {
         showToast('Payment Logs parse error: ' + err.message, true);
         return;
       }
       if (pmts.length === 0) return;
 
-      let matched = 0, notFound = 0, stored = 0;
+      let notFound = 0, stored = 0, duplicates = 0;
       let allInv = await dbReadAll(STORES.invoices);
-      let invMap = new Map(allInv.map(i => [i.invoiceNo, i]));
+      let byKey = new Map(allInv.map(i => [i._key || invoiceKey(i), i]));
+      let byPartyNo = new Map(allInv.map(i => [i.partyName + '\u0000' + i.invoiceNo, i]));
+      let byNo = new Map();
+      allInv.forEach(i => { if (!byNo.has(i.invoiceNo)) byNo.set(i.invoiceNo, i); });
+
+      let existingPmts = await dbReadAll(STORES.payments);
+      let seen = new Set(existingPmts.map(paymentKey));
       let pmtRecords = [];
       let touchedInvoices = new Set();
       for (let pmt of pmts) {
-        let inv = invMap.get(pmt.invoiceNo);
+        let inv = byKey.get(pmt.partyName + '\u0000' + pmt.invoiceNo) ||
+          byPartyNo.get(pmt.partyName + '\u0000' + pmt.invoiceNo) ||
+          byNo.get(pmt.invoiceNo);
         if (!inv) {
           notFound++;
           continue;
         }
-        pmtRecords.push({
+        let rec = {
           partyName: pmt.partyName || inv.partyName,
           invoiceNo: pmt.invoiceNo,
+          invoiceKey: inv._key,
           amount: pmt.amount,
           date: pmt.date || new Date(),
           remark: pmt.remark || '',
           createdAt: new Date(),
           imported: true
-        });
+        };
+        let key = paymentKey(rec);
+        if (seen.has(key)) { duplicates++; continue; }
+        seen.add(key);
+        pmtRecords.push(rec);
         stored++;
-        matched++;
-        touchedInvoices.add(pmt.invoiceNo);
+        touchedInvoices.add(inv._key);
       }
-      await dbWrite(STORES.payments, pmtRecords);
-      for (let invNo of touchedInvoices) {
-        await recalculateInvoice(invNo);
-      }
-      showToast(`Payment Logs: ${stored} payment(s) recorded, ${notFound} invoice(s) not found in ledger`);
+      if (pmtRecords.length > 0) await dbWrite(STORES.payments, pmtRecords);
+      if (touchedInvoices.size > 0) await recalculateInvoices(Array.from(touchedInvoices));
+      showToast(`Payment Logs: ${stored} recorded, ${duplicates} duplicate(s) skipped, ${notFound} invoice(s) not found`);
       await refreshDashboard();
     }
 
@@ -2494,49 +2914,60 @@
     async function processCallingListUpload(bytes) {
       showToast('Processing Calling List...');
       let items;
-      try { items = parseCallingList(bytes); } catch (err) {
+      try { await ensureXLSX(); items = parseCallingList(bytes); } catch (err) {
         showToast('Calling List parse error: ' + err.message, true);
         return;
       }
       if (items.length === 0) return;
 
-      let updated = 0, newLogs = 0, skipped = 0;
-      let matchedInvNos = new Set();
-      let partyCallStatus = {}; // track best status per party across multiple invoice rows
+      let allInv = await dbReadAll(STORES.invoices);
+      let byPartyNo = new Map(allInv.map(i => [i.partyName + '\u0000' + i.invoiceNo, i]));
+      let byNo = new Map();
+      allInv.forEach(i => { if (!byNo.has(i.invoiceNo)) byNo.set(i.invoiceNo, i); });
+
+      let skipped = 0;
+      let partyItems = new Map();
       for (let item of items) {
-        let inv = await dbRead(STORES.invoices, item.invoiceNo);
+        let inv = byPartyNo.get(item.partyName + '\u0000' + item.invoiceNo) || byNo.get(item.invoiceNo);
         if (!inv) {
           skipped++;
-          continue; // Skip invoices not in dashboard (may have been paid/removed)
+          continue; // Invoice may have been paid or removed from this dashboard
         }
-        matchedInvNos.add(item.invoiceNo);
-
-        // Track best (non-default) call status per party
-        if (item.partyName && item.callStatus && item.callStatus !== 'Not Called') {
-          partyCallStatus[item.partyName] = item.callStatus;
-        }
+        // Group by the invoice's canonical party name so the remark lands on the
+        // same party the ledger and calling list read from.
+        let canonicalParty = inv.partyName;
+        if (!partyItems.has(canonicalParty)) partyItems.set(canonicalParty, []);
+        partyItems.get(canonicalParty).push(item);
       }
 
-      // Apply call status and remarks to call logs per party
-      for (let item of items) {
-        if (!item.partyName) continue;
-        if (!matchedInvNos.has(item.invoiceNo)) continue; // Skip if invoice not in dashboard
-        let status = partyCallStatus[item.partyName] || item.callStatus || 'Not Called';
-        let existing = await getCallLog(item.partyName);
+      let updated = 0, newLogs = 0;
+      for (let [partyName, partyRows] of partyItems) {
+        if (!partyName) continue;
+        // Choose the most informative status, never simply the last row.
+        let status = partyRows.reduce((best, r) => pickCallStatus(best, r.callStatus || 'Not Called'), 'Not Called');
 
-        // Build remark entries: preserve both Previous and New Remarks separately
+        // Build remark entries from every remark-like column, preserving all text.
         let remarkEntries = [];
-        if (item.previousRemarks) {
-          remarkEntries.push({ agent: 'Import', status, text: '[Previous] ' + item.previousRemarks });
-        }
-        if (item.newRemark && item.newRemark !== item.previousRemarks) {
-          remarkEntries.push({ agent: 'Import', status, text: '[New] ' + item.newRemark });
-        } else if (item.newRemark && !item.previousRemarks) {
-          remarkEntries.push({ agent: 'Import', status, text: item.newRemark });
+        let seenText = new Set();
+        for (let item of partyRows) {
+          let parts = (item.remarkParts && item.remarkParts.length)
+            ? item.remarkParts.map(p => ({ label: p.header, text: p.text }))
+            : [
+                ...(item.previousRemarks ? [{ label: 'Previous Remarks', text: item.previousRemarks }] : []),
+                ...(item.newRemark && item.newRemark !== item.previousRemarks ? [{ label: 'New Remarks', text: item.newRemark }] : [])
+              ];
+          for (let part of parts) {
+            if (!part.text) continue;
+            let text = '[' + (part.label || 'Remark') + '] ' + part.text;
+            if (seenText.has(text)) continue;
+            seenText.add(text);
+            remarkEntries.push({ agent: 'Import', status: status, text: text });
+          }
         }
 
+        let existing = await getCallLog(partyName);
         if (!existing) {
-          let logEntry = { partyName: item.partyName, currentStatus: status, remarksHistory: [] };
+          let logEntry = { partyName: partyName, currentStatus: status, remarksHistory: [] };
           if (remarkEntries.length > 0) {
             remarkEntries.forEach(r => {
               logEntry.remarksHistory.push({ Timestamp: nowStr(), Agent: r.agent, Status: r.status, Text: r.text });
@@ -2548,8 +2979,9 @@
           newLogs++;
         } else {
           let hasNewInfo = false;
-          if (status !== 'Not Called' && existing.currentStatus !== status) {
-            existing.currentStatus = status;
+          let mergedStatus = pickCallStatus(existing.currentStatus || 'Not Called', status);
+          if (mergedStatus !== existing.currentStatus) {
+            existing.currentStatus = mergedStatus;
             hasNewInfo = true;
           }
           if (!existing.remarksHistory) existing.remarksHistory = [];
@@ -2580,9 +3012,10 @@
       let callLogs = await dbReadAll(STORES.callLogs);
       let payments = await dbReadAll(STORES.payments);
       let payload = {
-        version: 2,
+        version: 3,
         exportedAt: nowStr(),
         invoices: invoices.map(i => ({
+          _key: i._key || invoiceKey(i),
           invoiceNo: i.invoiceNo,
           partyName: i.partyName,
           groupName: i.groupName,
@@ -2590,8 +3023,13 @@
           dueDate: i.dueDate,
           originalAmount: i.originalAmount,
           pendingAmount: i.pendingAmount,
+          initialPendingAmount: i.initialPendingAmount,
           status: i.status,
           isManuallyPaid: i.isManuallyPaid,
+          remarks: i.remarks || '',
+          riskLevel: i.riskLevel || '',
+          sourceOverdueDays: i.sourceOverdueDays,
+          sourceAgingBucket: i.sourceAgingBucket || '',
           phone: i.phone || '',
           email: i.email || ''
         })),
@@ -2601,9 +3039,9 @@
           remarksHistory: c.remarksHistory
         })),
         payments: payments.map(p => ({
-          id: p.id,
           partyName: p.partyName,
           invoiceNo: p.invoiceNo,
+          invoiceKey: p.invoiceKey || (p.partyName + '\u0000' + p.invoiceNo),
           amount: p.amount,
           date: p.date,
           remark: p.remark,
@@ -2630,124 +3068,201 @@
         showToast('Invalid JSON file', true);
         return;
       }
-      if (!payload.invoices || !payload.callLogs) {
+      if (!Array.isArray(payload.invoices) || !Array.isArray(payload.callLogs)) {
         showToast('Invalid sync file format', true);
         return;
       }
 
-      let invCount = 0,
-        callCount = 0;
+      let invCount = 0, callCount = 0;
       let existingInv = await dbReadAll(STORES.invoices);
-      let invMap = new Map(existingInv.map(i => [i.invoiceNo, i]));
+      let invMap = new Map(existingInv.map(i => [i._key || invoiceKey(i), i]));
       let invWrites = [];
+      let touchedKeys = new Set();
       for (let inv of payload.invoices) {
-        let existing = invMap.get(inv.invoiceNo);
+        if (!inv || !inv.invoiceNo) continue;
+        let key = inv._key || invoiceKey(inv);
+        let existing = invMap.get(key);
         if (!existing) {
-          invWrites.push({
+          let initial = (inv.initialPendingAmount !== undefined && inv.initialPendingAmount !== null)
+            ? inv.initialPendingAmount
+            : (inv.pendingAmount || inv.originalAmount || 0);
+          let row = {
+            _key: key,
             invoiceNo: inv.invoiceNo,
-            partyName: inv.partyName,
+            partyName: inv.partyName || 'Unknown',
             groupName: inv.groupName || 'General',
-            invoiceDate: inv.invoiceDate ? new Date(inv.invoiceDate) : new Date(),
-            dueDate: inv.dueDate ? new Date(inv.dueDate) : new Date(),
-            originalAmount: inv.originalAmount || 0,
-            pendingAmount: inv.pendingAmount || 0,
-            initialPendingAmount: inv.initialPendingAmount || inv.pendingAmount || inv.originalAmount || 0,
+            invoiceDate: parseExcelDate(inv.invoiceDate) || new Date(),
+            dueDate: parseExcelDate(inv.dueDate) || null,
+            originalAmount: Math.max(0, Number(inv.originalAmount) || 0),
+            pendingAmount: Math.max(0, Number(inv.pendingAmount) || 0),
+            initialPendingAmount: Math.max(0, Number(initial) || 0),
             status: inv.status || 'Unpaid',
             isManuallyPaid: inv.isManuallyPaid || false,
+            remarks: inv.remarks || '',
+            riskLevel: inv.riskLevel || '',
+            sourceOverdueDays: inv.sourceOverdueDays != null ? inv.sourceOverdueDays : null,
+            sourceAgingBucket: inv.sourceAgingBucket || '',
             phone: inv.phone || '',
             email: inv.email || ''
-          });
+          };
+          invWrites.push(row);
+          invMap.set(key, row);
+          touchedKeys.add(key);
           invCount++;
         } else {
-          // Merge: update pending amount and manual status
-          existing.pendingAmount = inv.pendingAmount;
-          existing.initialPendingAmount = inv.initialPendingAmount || inv.pendingAmount || inv.originalAmount || existing.initialPendingAmount;
+          // Never overwrite the opening balance, and never take a stale pending amount.
+          // Balances are recalculated from the merged payments below.
+          if (existing.initialPendingAmount === undefined || existing.initialPendingAmount === null) {
+            existing.initialPendingAmount = (inv.initialPendingAmount !== undefined && inv.initialPendingAmount !== null)
+              ? inv.initialPendingAmount
+              : (existing.pendingAmount || existing.originalAmount || 0);
+          }
           existing.isManuallyPaid = inv.isManuallyPaid || existing.isManuallyPaid;
-          if (inv.status) existing.status = inv.status;
           if (inv.phone) existing.phone = inv.phone;
           if (inv.email) existing.email = inv.email;
+          if (inv.remarks) existing.remarks = inv.remarks;
+          if (inv.riskLevel) existing.riskLevel = inv.riskLevel;
           invWrites.push(existing);
+          touchedKeys.add(key);
           invCount++;
         }
       }
-      await dbWrite(STORES.invoices, invWrites);
+      if (invWrites.length > 0) await dbWrite(STORES.invoices, invWrites);
 
       let existingLogs = await dbReadAll(STORES.callLogs);
       let logMap = new Map(existingLogs.map(l => [l.partyName, l]));
       let logWrites = [];
       for (let cl of payload.callLogs) {
+        if (!cl || !cl.partyName) continue;
         let existing = logMap.get(cl.partyName);
         if (!existing) {
-          logWrites.push(cl);
-          logMap.set(cl.partyName, cl);
+          let row = {
+            partyName: cl.partyName,
+            currentStatus: cl.currentStatus || 'Not Called',
+            remarksHistory: Array.isArray(cl.remarksHistory) ? cl.remarksHistory : []
+          };
+          logWrites.push(row);
+          logMap.set(cl.partyName, row);
           callCount++;
-        } else if (cl.remarksHistory && cl.remarksHistory.length > 0) {
-          let existingTimestamps = new Set(existing.remarksHistory.map(r => r.Timestamp + r.Text));
-          let newRemarks = cl.remarksHistory.filter(r => !existingTimestamps.has(r.Timestamp + r.Text));
+        } else if (Array.isArray(cl.remarksHistory) && cl.remarksHistory.length > 0) {
+          if (!Array.isArray(existing.remarksHistory)) existing.remarksHistory = [];
+          let existingTimestamps = new Set(existing.remarksHistory.map(r => r.Timestamp + '\u0000' + r.Text));
+          let newRemarks = cl.remarksHistory.filter(r => !existingTimestamps.has(r.Timestamp + '\u0000' + r.Text));
           if (newRemarks.length > 0) {
             existing.remarksHistory.push(...newRemarks);
-            existing.currentStatus = cl.currentStatus || existing.currentStatus;
+            existing.currentStatus = pickCallStatus(existing.currentStatus || 'Not Called', cl.currentStatus || 'Not Called');
             logWrites.push(existing);
           }
           callCount++;
         }
       }
-      await dbWrite(STORES.callLogs, logWrites);
+      if (logWrites.length > 0) await dbWrite(STORES.callLogs, logWrites);
 
-      if (payload.payments && payload.payments.length > 0) {
-        let pmtCount = 0;
+      let pmtCount = 0, pmtSkipped = 0;
+      if (Array.isArray(payload.payments) && payload.payments.length > 0) {
         let existingPmts = await dbReadAll(STORES.payments);
-        let pmtIds = new Set(existingPmts.map(p => p.id));
+        let seen = new Set(existingPmts.map(paymentKey));
         let pmtWrites = [];
         for (let pmt of payload.payments) {
-          if (!pmtIds.has(pmt.id)) {
-            pmtWrites.push({
-              id: pmt.id,
-              partyName: pmt.partyName,
-              invoiceNo: pmt.invoiceNo,
-              amount: pmt.amount,
-              date: pmt.date ? new Date(pmt.date) : new Date(),
-              remark: pmt.remark || '',
-              createdAt: pmt.createdAt ? new Date(pmt.createdAt) : new Date(),
-              imported: pmt.imported || false
-            });
-            pmtCount++;
-          }
+          if (!pmt || !pmt.invoiceNo) continue;
+          let rec = {
+            partyName: pmt.partyName || 'Unknown',
+            invoiceNo: pmt.invoiceNo,
+            invoiceKey: pmt.invoiceKey || ((pmt.partyName || 'Unknown') + '\u0000' + pmt.invoiceNo),
+            amount: Number(pmt.amount) || 0,
+            date: parseExcelDate(pmt.date) || new Date(),
+            remark: pmt.remark || '',
+            createdAt: pmt.createdAt ? new Date(pmt.createdAt) : new Date(),
+            imported: !!pmt.imported
+          };
+          if (!(rec.amount > 0)) continue;
+          let pKey = paymentKey(rec);
+          if (seen.has(pKey)) { pmtSkipped++; continue; }
+          seen.add(pKey);
+          pmtWrites.push(rec);
+          touchedKeys.add(rec.invoiceKey);
+          pmtCount++;
         }
-        await dbWrite(STORES.payments, pmtWrites);
-        showToast(`Sync merged: ${invCount} invoices, ${callCount} call logs, ${pmtCount} payments`);
-      } else {
-        showToast(`Sync merged: ${invCount} invoices, ${callCount} call logs`);
+        if (pmtWrites.length > 0) await dbWrite(STORES.payments, pmtWrites);
       }
+
+      if (touchedKeys.size > 0) await recalculateInvoices(Array.from(touchedKeys));
+      showToast(`Sync merged: ${invCount} invoices, ${callCount} call logs, ${pmtCount} payments` +
+        (pmtSkipped ? `, ${pmtSkipped} duplicate payment(s) skipped` : ''));
       await refreshDashboard();
     }
 
     // ============================================================
     // PAYMENT DESK
     // ============================================================
+    let customerSuggestionItems = [];
+    let activeCustomerSuggestion = -1;
+
     function suggestCustomers() {
       let input = document.getElementById('paymentCustomer');
       let val = input.value.toLowerCase().trim();
       let suggestions = document.getElementById('paymentSuggestions');
-      if (!val) { suggestions.classList.add('hidden'); return; }
+      if (!val) { hideCustomerSuggestions(); return; }
 
       dbReadAll(STORES.invoices).then(invoices => {
-        let parties = [...new Set(invoices.map(i => i.partyName))];
+        let parties = [...new Set(invoices.map(i => i.partyName))].filter(Boolean);
         let filtered = parties.filter(p => p.toLowerCase().includes(val)).slice(0, 10);
-        if (filtered.length === 0) { suggestions.classList.add('hidden'); return; }
-        suggestions.innerHTML = filtered.map(p =>
-          `<div class="autocomplete-item" data-name="${p.replace(/"/g, '&quot;')}">${htmlEscape(p)}</div>`
-        ).join('');
-        suggestions.querySelectorAll('.autocomplete-item').forEach(el => {
-          el.addEventListener('click', () => selectCustomer(el.dataset.name));
+        suggestions.replaceChildren();
+        customerSuggestionItems = [];
+        activeCustomerSuggestion = -1;
+        if (filtered.length === 0) { hideCustomerSuggestions(); return; }
+
+        filtered.forEach((p, i) => {
+          let item = document.createElement('div');
+          item.className = 'autocomplete-item';
+          item.id = 'customerSuggestion' + i;
+          item.setAttribute('role', 'option');
+          item.setAttribute('aria-selected', 'false');
+          item.textContent = p; // textContent, not innerHTML: user data cannot become markup
+          item.dataset.name = p;
+          item.addEventListener('mousedown', (ev) => { ev.preventDefault(); selectCustomer(p); });
+          suggestions.appendChild(item);
+          customerSuggestionItems.push(item);
         });
         suggestions.classList.remove('hidden');
+        input.setAttribute('aria-expanded', 'true');
       });
+    }
+
+    function hideCustomerSuggestions() {
+      let suggestions = document.getElementById('paymentSuggestions');
+      let input = document.getElementById('paymentCustomer');
+      if (suggestions) suggestions.classList.add('hidden');
+      if (input) input.setAttribute('aria-expanded', 'false');
+      customerSuggestionItems = [];
+      activeCustomerSuggestion = -1;
+    }
+
+    function handleCustomerKeydown(e) {
+      let items = customerSuggestionItems;
+      if (!items || items.length === 0) return;
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        activeCustomerSuggestion = e.key === 'ArrowDown'
+          ? (activeCustomerSuggestion + 1) % items.length
+          : (activeCustomerSuggestion - 1 + items.length) % items.length;
+        items.forEach((el, i) => {
+          let active = i === activeCustomerSuggestion;
+          el.classList.toggle('active', active);
+          el.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        items[activeCustomerSuggestion].scrollIntoView({ block: 'nearest' });
+      } else if (e.key === 'Enter' && activeCustomerSuggestion >= 0) {
+        e.preventDefault();
+        selectCustomer(items[activeCustomerSuggestion].dataset.name);
+      } else if (e.key === 'Escape') {
+        hideCustomerSuggestions();
+      }
     }
 
     function selectCustomer(name) {
       document.getElementById('paymentCustomer').value = name;
-      document.getElementById('paymentSuggestions').classList.add('hidden');
+      hideCustomerSuggestions();
       loadInvoicesForCustomer(name);
     }
 
@@ -2755,32 +3270,63 @@
       dbReadAll(STORES.invoices).then(invoices => {
         let filtered = invoices.filter(i => i.partyName === partyName && i.status === 'Unpaid' && i.pendingAmount > 0);
         let sel = document.getElementById('paymentInvoice');
+        // The composite key disambiguates identical invoice numbers from different parties.
         sel.innerHTML = '<option value="">-- Select Invoice --</option>' +
           filtered.map(i => {
-            let escNo = htmlEscape(i.invoiceNo);
-            return `<option value="${escNo}">${escNo} - ${fmtCurrency(i.pendingAmount)}</option>`;
+            let key = htmlEscape(i._key || invoiceKey(i));
+            let label = htmlEscape(i.invoiceNo);
+            return `<option value="${key}">${label} - ${fmtCurrency(i.pendingAmount)}</option>`;
           }).join('');
       });
     }
 
-    async function recalculateInvoice(invNo) {
-      let inv = await dbRead(STORES.invoices, invNo);
-      if (!inv) return;
-      let payments = await dbReadAll(STORES.payments);
-      let totalPaid = payments
-        .filter(p => p.invoiceNo === invNo)
-        .reduce((sum, p) => sum + p.amount, 0);
-      let basePending = (inv.initialPendingAmount !== undefined && inv.initialPendingAmount !== null) ? inv.initialPendingAmount : inv.originalAmount;
-      inv.pendingAmount = Math.max(0, basePending - totalPaid);
-      if (inv.pendingAmount <= 0) {
-        inv.pendingAmount = 0;
-        inv.status = 'Paid';
-        inv.isManuallyPaid = totalPaid > 0;
-      } else {
-        inv.status = 'Unpaid';
-        inv.isManuallyPaid = false;
+    // Recalculate one or many invoices in a single pass over payments.
+    // refs may contain composite _keys, plain invoice numbers, or be omitted for all.
+    async function recalculateInvoices(refs) {
+      let [invoices, payments] = await Promise.all([
+        dbReadAll(STORES.invoices),
+        dbReadAll(STORES.payments)
+      ]);
+      let refSet = refs ? new Set(refs) : null;
+      let paymentsByRef = new Map();
+      for (let p of payments) {
+        let keys = new Set();
+        if (p.invoiceKey) keys.add(p.invoiceKey);
+        if (p.partyName != null && p.invoiceNo != null) keys.add(p.partyName + '\u0000' + p.invoiceNo);
+        keys.forEach(k => {
+          if (!paymentsByRef.has(k)) paymentsByRef.set(k, []);
+          paymentsByRef.get(k).push(p);
+        });
       }
-      await dbWrite(STORES.invoices, inv);
+
+      let updates = [];
+      for (let inv of invoices) {
+        let key = inv._key || invoiceKey(inv);
+        if (refSet && !refSet.has(key) && !refSet.has(inv.invoiceNo)) continue;
+        let list = paymentsByRef.get(key) || paymentsByRef.get(inv.partyName + '\u0000' + inv.invoiceNo) || [];
+        let totalPaid = list.reduce((sum, p) => sum + Number(p.amount || 0), 0);
+        let basePending = (inv.initialPendingAmount !== undefined && inv.initialPendingAmount !== null)
+          ? inv.initialPendingAmount
+          : (inv.originalAmount || 0);
+        inv.pendingAmount = Math.max(0, basePending - totalPaid);
+        if (inv.pendingAmount <= 0) {
+          inv.status = 'Paid';
+          inv.isManuallyPaid = totalPaid > 0 || !!inv.isManuallyPaid;
+        } else {
+          inv.status = 'Unpaid';
+          inv.isManuallyPaid = false;
+        }
+        updates.push(inv);
+      }
+      if (updates.length > 0) await dbWrite(STORES.invoices, updates);
+      return updates;
+    }
+
+    async function recalculateInvoice(ref, partyName) {
+      let all = await dbReadAll(STORES.invoices);
+      let inv = all.find(i => i._key === ref) || findInvoice(all, ref, partyName);
+      if (!inv) return;
+      await recalculateInvoices([inv._key || invoiceKey(inv)]);
     }
 
     async function logPayment() {
@@ -2795,27 +3341,35 @@
         return;
       }
 
-      let inv = await dbRead(STORES.invoices, invNo);
+      let allInv = await dbReadAll(STORES.invoices);
+      let inv = allInv.find(i => i._key === invNo) || findInvoice(allInv, invNo, party);
       if (!inv) { showToast('Invoice not found', true); return; }
 
-      let pmtDate = date ? new Date(date + 'T00:00:00') : new Date();
+      // Use local date parts; `new Date('YYYY-MM-DD')` is UTC and shifts the day in IST.
+      let pmtDate = parseDateInput(date) || new Date();
       let pmtRecord = {
         partyName: party,
-        invoiceNo: invNo,
+        invoiceNo: inv.invoiceNo,
+        invoiceKey: inv._key || invoiceKey(inv),
         amount: amt,
         date: pmtDate,
         remark: remark || '',
         createdAt: new Date()
       };
-      await dbWrite(STORES.payments, pmtRecord);
-      await recalculateInvoice(invNo);
+      try {
+        await dbWrite(STORES.payments, pmtRecord);
+        await recalculateInvoices([inv._key || invoiceKey(inv)]);
+      } catch (err) {
+        showToast('Payment could not be saved: ' + err.message, true);
+        return;
+      }
 
-      document.getElementById('paymentDate').value = new Date().toISOString().split('T')[0];
+      document.getElementById('paymentDate').value = todayStr();
       document.getElementById('paymentCustomer').value = '';
       document.getElementById('paymentAmount').value = '';
       document.getElementById('paymentRemark').value = '';
       document.getElementById('paymentInvoice').innerHTML = '<option value="">-- Select customer first --</option>';
-      showToast(`Payment logged: ${fmtCurrency(amt)} applied to ${invNo}`);
+      showToast(`Payment logged: ${fmtCurrency(amt)} applied to ${inv.invoiceNo}`);
       await refreshDashboard();
       renderPaymentLog();
     }
@@ -2834,7 +3388,7 @@
         let sorted = filtered.sort((a, b) => new Date(b.date || b.createdAt) - new Date(a.date || a.createdAt));
         let tbody = document.getElementById('paymentLogBody');
         if (sorted.length === 0) {
-          tbody.innerHTML = '<tr><td colspan="6" class="text-center text-white/50">No payments recorded yet</td></tr>';
+          tbody.innerHTML = '<tr><td colspan="6" class="text-center text-white/70">No payments recorded yet</td></tr>';
           return;
         }
         tbody.innerHTML = sorted.map(p => {
@@ -2849,8 +3403,8 @@
             <td class="font-mono text-sm font-bold">${fmtCurrency(p.amount)}</td>
             <td class="text-sm text-white/80 max-w-[200px] truncate" title="${remark}">${remark}</td>
             <td class="whitespace-nowrap">
-              <button onclick="editPayment(${p.id})" class="btn-secondary text-xs px-2 py-1 mr-1" title="Edit"><i class="fa-solid fa-pen"></i></button>
-              <button onclick="deletePayment(${p.id})" class="btn-secondary text-xs px-2 py-1 text-red-600 hover:bg-red-50" title="Delete"><i class="fa-solid fa-trash-can"></i></button>
+              <button onclick="editPayment(${p.id})" class="btn-secondary text-xs px-2 py-1 mr-1" aria-label="Edit payment" title="Edit"><i class="fa-solid fa-pen" aria-hidden="true"></i></button>
+              <button onclick="deletePayment(${p.id})" class="btn-secondary text-xs px-2 py-1 text-red-600 hover:bg-red-500/10" aria-label="Delete payment" title="Delete"><i class="fa-solid fa-trash-can" aria-hidden="true"></i></button>
             </td>
           </tr>`;
         }).join('');
@@ -2864,12 +3418,12 @@
         let p = payments.find(x => x.id === id);
         if (!p) { showToast('Payment not found', true); return; }
         editPaymentId = id;
-        document.getElementById('editPaymentDate').value = p.date ? new Date(p.date).toISOString().split('T')[0] : '';
+        document.getElementById('editPaymentDate').value = p.date ? toDateInputValue(p.date) : '';
         document.getElementById('editPaymentParty').value = p.partyName || '';
         document.getElementById('editPaymentInvoice').value = p.invoiceNo || '';
         document.getElementById('editPaymentAmount').value = p.amount || '';
         document.getElementById('editPaymentRemark').value = p.remark || '';
-        document.getElementById('editPaymentModal').classList.add('active');
+        openModal('editPaymentModal');
       });
     }
 
@@ -2878,7 +3432,6 @@
       let p = await dbRead(STORES.payments, editPaymentId);
       if (!p) { showToast('Payment not found', true); return; }
 
-      let oldAmount = p.amount;
       let oldInvoice = p.invoiceNo;
       let newAmount = parseFloat(document.getElementById('editPaymentAmount').value);
       let newDate = document.getElementById('editPaymentDate').value;
@@ -2891,13 +3444,13 @@
 
       p.amount = newAmount;
       p.remark = newRemark;
-      p.date = newDate ? new Date(newDate) : p.date;
+      p.date = parseDateInput(newDate) || p.date;
       p.updatedAt = new Date();
       await dbWrite(STORES.payments, p);
 
-      await recalculateInvoice(p.invoiceNo);
+      await recalculateInvoice(p.invoiceKey || p.invoiceNo, p.partyName);
       if (oldInvoice !== p.invoiceNo) {
-        await recalculateInvoice(oldInvoice);
+        await recalculateInvoice(oldInvoice, p.partyName);
       }
 
       closeModal('editPaymentModal');
@@ -2912,13 +3465,14 @@
       let p = await dbRead(STORES.payments, id);
       if (!p) { showToast('Payment not found', true); return; }
       await dbDelete(STORES.payments, id);
-      await recalculateInvoice(p.invoiceNo);
+      await recalculateInvoice(p.invoiceKey || p.invoiceNo, p.partyName);
       showToast('Payment deleted');
       await refreshDashboard();
       renderPaymentLog();
     }
 
     async function exportPaymentLogsExcel() {
+      try { await ensureXLSX(); } catch (err) { showToast('Excel library failed to load: ' + err.message, true); return; }
       let payments = await dbReadAll(STORES.payments);
       let sorted = payments.slice().sort((a, b) => new Date(b.date || b.createdAt) - new Date(a.date || a.createdAt));
       let rows = [['Date', 'Party Name', 'Invoice No', 'Amount (₹)', 'Remark']];
@@ -2932,10 +3486,10 @@
       for (let i = 2; i <= rows.length; i++) {
         // Date column (A)
         let ref = XLSX.utils.encode_cell({ r: i - 1, c: 0 });
-        if (ws[ref] && ws[ref].t === 'n') ws[ref].z = 'dd-mmm-yy';
+        if (ws[ref] && (ws[ref].t === 'n' || ws[ref].t === 'd')) ws[ref].z = 'dd-mmm-yy';
         // Amount column (D)
         ref = XLSX.utils.encode_cell({ r: i - 1, c: 3 });
-        if (ws[ref] && ws[ref].t === 'n') ws[ref].z = '#,##0.00';
+        if (ws[ref] && (ws[ref].t === 'n' || ws[ref].t === 'd')) ws[ref].z = '#,##0.00';
       }
       XLSX.utils.book_append_sheet(wb, ws, 'Payment Logs');
       let wbout = XLSX.write(wb, { bookType: 'xlsx', type: 'array', cellDates: true });
@@ -2950,6 +3504,7 @@
     }
 
     async function exportLedgerExcel() {
+      try { await ensureXLSX(); } catch (err) { showToast('Excel library failed to load: ' + err.message, true); return; }
       let invoices = await getEnrichedInvoices();
       let callLogs = await getCallLogs();
       let callLogMap = toCallLogMap(callLogs);
@@ -2974,11 +3529,11 @@
       for (let i = 2; i <= unpaidRows.length; i++) {
         for (let c of [3, 4]) { // D (Invoice Date), E (Due Date)
           let ref = XLSX.utils.encode_cell({ r: i - 1, c });
-          if (wsUnpaid[ref] && wsUnpaid[ref].t === 'n') wsUnpaid[ref].z = 'dd-mmm-yy';
+          if (wsUnpaid[ref] && (wsUnpaid[ref].t === 'n' || wsUnpaid[ref].t === 'd')) wsUnpaid[ref].z = 'dd-mmm-yy';
         }
         for (let c of [5, 6, 7]) { // F (Original), G (Pending), H (Paid)
           let ref = XLSX.utils.encode_cell({ r: i - 1, c });
-          if (wsUnpaid[ref] && wsUnpaid[ref].t === 'n') wsUnpaid[ref].z = '#,##0.00';
+          if (wsUnpaid[ref] && (wsUnpaid[ref].t === 'n' || wsUnpaid[ref].t === 'd')) wsUnpaid[ref].z = '#,##0.00';
         }
       }
       XLSX.utils.book_append_sheet(wb, wsUnpaid, 'Unpaid Invoices');
@@ -2988,11 +3543,11 @@
       for (let i = 2; i <= paidRows.length; i++) {
         for (let c of [3, 4]) {
           let ref = XLSX.utils.encode_cell({ r: i - 1, c });
-          if (wsPaid[ref] && wsPaid[ref].t === 'n') wsPaid[ref].z = 'dd-mmm-yy';
+          if (wsPaid[ref] && (wsPaid[ref].t === 'n' || wsPaid[ref].t === 'd')) wsPaid[ref].z = 'dd-mmm-yy';
         }
         for (let c of [5, 6, 7]) {
           let ref = XLSX.utils.encode_cell({ r: i - 1, c });
-          if (wsPaid[ref] && wsPaid[ref].t === 'n') wsPaid[ref].z = '#,##0.00';
+          if (wsPaid[ref] && (wsPaid[ref].t === 'n' || wsPaid[ref].t === 'd')) wsPaid[ref].z = '#,##0.00';
         }
       }
       XLSX.utils.book_append_sheet(wb, wsPaid, 'Paid Invoices');
@@ -3012,7 +3567,7 @@
     // CALL STATUS MANAGEMENT
     // ============================================================
     function openStatusModal(encodedParty) {
-      let partyName = decodeURIComponent(encodedParty);
+      let partyName = decodeArg(encodedParty);
       currentStatusChangeParty = partyName;
       document.getElementById('statusChangeParty').textContent = 'Party: ' + partyName;
       getCallLog(partyName).then(log => {
@@ -3021,7 +3576,7 @@
         document.getElementById('statusChangeSelect').value = curStatus;
         document.getElementById('statusChangeRemarks').value = '';
       });
-      document.getElementById('statusChangeModal').classList.add('active');
+      openModal('statusChangeModal');
     }
 
     async function saveStatusChange() {
@@ -3037,24 +3592,38 @@
     // ============================================================
     // COMMUNICATION ENGINE
     // ============================================================
+    function decodeArg(value) {
+      try { return decodeURIComponent(String(value == null ? '' : value)); }
+      catch (e) { return String(value == null ? '' : value); }
+    }
+
     function openWhatsApp(partyName, invoiceNo, pendingAmount, overdueDays, phone) {
-      partyName = decodeURIComponent(partyName);
-      invoiceNo = decodeURIComponent(invoiceNo);
-      let msg = `Dear ${partyName}, your invoice ${invoiceNo} is overdue by ${overdueDays} days. Please remit the pending balance of ${fmtCurrency(pendingAmount)} to avoid credit hold.`;
-      let url = phone ?
-        `https://wa.me/${String(phone).replace(/[^0-9]/g, '')}?text=${encodeURIComponent(msg)}` :
+      partyName = decodeArg(partyName);
+      invoiceNo = decodeArg(invoiceNo);
+      phone = decodeArg(phone);
+      let dueDate = new Date();
+      dueDate.setDate(dueDate.getDate() - (Number(overdueDays) || 0));
+      let msg = `Dear ${partyName}, invoice ${invoiceNo} is overdue by ${overdueDays} days (due ${fmtDate(dueDate)}). ` +
+        `Please remit the pending balance of ${fmtCurrency(pendingAmount)} to avoid credit hold.`;
+      // Keep a leading '+', strip formatting, and let wa.me use the international number.
+      let digits = phone.replace(/[^\d+]/g, '').replace(/(?!^)\+/g, '').replace(/^\+/, '');
+      let url = digits ?
+        `https://wa.me/${encodeURIComponent(digits)}?text=${encodeURIComponent(msg)}` :
         `https://web.whatsapp.com/send?text=${encodeURIComponent(msg)}`;
-      window.open(url, '_blank');
+      window.open(url, '_blank', 'noopener');
     }
 
     function openEmail(partyName, invoiceNo, pendingAmount, overdueDays, email) {
-      partyName = decodeURIComponent(partyName);
-      invoiceNo = decodeURIComponent(invoiceNo);
+      partyName = decodeArg(partyName);
+      invoiceNo = decodeArg(invoiceNo);
+      email = decodeArg(email).replace(/[\r\n<>]/g, '').trim();
+      let dueDate = new Date();
+      dueDate.setDate(dueDate.getDate() - (Number(overdueDays) || 0));
       let subject = `Overdue Invoice ${invoiceNo} - Payment Reminder`;
       let body =
-        `Dear ${partyName},\r\n\r\nThis is a reminder that invoice ${invoiceNo} is overdue by ${overdueDays} days.\r\n\r\nPending Balance: ${fmtCurrency(pendingAmount)}\r\nDue Date: ${fmtDate(new Date())}\r\n\r\nPlease arrange payment at the earliest to avoid any credit hold.\r\n\r\nThank you.`;
-      let url = `mailto:${email || ''}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      window.open(url, '_blank');
+        `Dear ${partyName},\r\n\r\nThis is a reminder that invoice ${invoiceNo} is overdue by ${overdueDays} days (due ${fmtDate(dueDate)}).\r\n\r\nPending Balance: ${fmtCurrency(pendingAmount)}\r\n\r\nPlease arrange payment at the earliest to avoid any credit hold.\r\n\r\nThank you.`;
+      let url = `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = url;
     }
 
     // ============================================================
@@ -3063,6 +3632,7 @@
     let currentFilters = { group: '__all', agingBucket: '__all', callStatus: '__all', status: '__all' };
     let ledgerSortAsc = false;
     let callingSortAsc = false;
+    let ledgerRenderLimit = 200; // simple chunking keeps large ledgers responsive
 
     function toggleLedgerSort() {
       ledgerSortAsc = !ledgerSortAsc;
@@ -3093,6 +3663,7 @@
       currentFilters.agingBucket = document.getElementById('filterAgingBucket').value;
       currentFilters.callStatus = document.getElementById('filterCallStatus').value;
       currentFilters.status = document.getElementById('ledgerStatusFilter').value;
+      ledgerRenderLimit = 200;
       refreshDashboard();
     }
 
@@ -3102,6 +3673,7 @@
       document.getElementById('filterCallStatus').value = '__all';
       document.getElementById('ledgerStatusFilter').value = '__all';
       currentFilters = { group: '__all', agingBucket: '__all', callStatus: '__all', status: '__all' };
+      ledgerRenderLimit = 200;
       refreshDashboard();
     }
 
@@ -3172,14 +3744,17 @@
 
       let popup = document.createElement('div');
       popup.className = 'col-filter-popup';
-      popup.innerHTML = options.map(o =>
-        `<div class="col-filter-opt${o.value === currentVal ? ' active' : ''}" data-value="${o.value}">${o.label}</div>`
-      ).join('');
-
-      popup.querySelectorAll('.col-filter-opt').forEach(el => {
-        el.addEventListener('click', (e) => {
+      popup.setAttribute('role', 'listbox');
+      options.forEach(o => {
+        let item = document.createElement('div');
+        item.className = 'col-filter-opt' + (o.value === currentVal ? ' active' : '');
+        item.setAttribute('role', 'option');
+        item.setAttribute('aria-selected', o.value === currentVal ? 'true' : 'false');
+        item.dataset.value = o.value;
+        item.textContent = o.label; // textContent prevents imported group names from injecting HTML
+        item.addEventListener('click', (e) => {
           e.stopPropagation();
-          let val = el.dataset.value;
+          let val = item.dataset.value;
           if (col === 'group') { currentFilters.group = val; document.getElementById('filterGroup').value = val; }
           else if (col === 'agingBucket') { currentFilters.agingBucket = val; document.getElementById('filterAgingBucket').value = val; }
           else if (col === 'callStatus') { currentFilters.callStatus = val; document.getElementById('filterCallStatus').value = val; }
@@ -3187,6 +3762,7 @@
           popup.remove();
           refreshDashboard();
         });
+        popup.appendChild(item);
       });
 
       // Position below the button
@@ -3250,7 +3826,7 @@
           <div class="mt-2 h-1.5 rounded-full bg-white/5 overflow-hidden">
             <div class="h-full rounded-full transition-all duration-500" style="width:${barWidth}%;background:${b.color}"></div>
           </div>
-          <p class="text-[10px] text-white/50 mt-1">${pct}% of total</p>
+          <p class="text-[10px] text-white/70 mt-1">${pct}% of total</p>
         </div>`;
       }).join('');
     }
@@ -3264,10 +3840,13 @@
       chartHighRiskByCollector = null;
 
     function renderCharts(agg, invoices, callLogs) {
-      renderAgingChart(agg);
-      renderOutstandingByCollectorChart(agg);
-      renderHighRiskByCollectorChart(agg);
-      renderCallStatusChart(invoices, callLogs);
+      // The table still works if the chart CDN is unavailable.
+      if (typeof Chart !== 'undefined') {
+        renderAgingChart(agg);
+        renderOutstandingByCollectorChart(agg);
+        renderHighRiskByCollectorChart(agg);
+        renderCallStatusChart(invoices, callLogs);
+      }
       renderTopOverdueTable(agg);
     }
 
@@ -3473,7 +4052,7 @@
     function renderCallStatusChart(invoices, callLogs) {
       let ctx = document.getElementById('chartCallStatus').getContext('2d');
       if (chartCallStatus) chartCallStatus.destroy();
-      let callingParties = [...new Set(invoices.filter(i => i.status === 'Unpaid' && i.pendingAmount > 0 && i._overdueDays > 30).map(i => i.partyName))];
+      let callingParties = [...new Set(buildCallingList(invoices, callLogs).map(i => i.partyName))];
       let cmap = toCallLogMap(callLogs);
       let statuses = ['Not Called', 'Completed', 'Follow-up', 'Disputed Bill', 'Unreachable'];
       let counts = statuses.map(s => {
@@ -3555,12 +4134,12 @@
       }
       empty.style.display = 'none';
       tbody.innerHTML = limited.map((d, i) => {
-        let bucketIdx = d.maxDays > 90 ? 3 : d.maxDays > 60 ? 2 : d.maxDays > 30 ? 1 : 0;
+        let bucketIdx = d.maxDays >= 90 ? 3 : d.maxDays >= 61 ? 2 : d.maxDays >= 31 ? 1 : 0;
         let bucketColor = AGING_BUCKET_COLORS[bucketIdx] || '#22c55e';
         let bucketLabel = AGING_BUCKET_LABELS[bucketIdx] || 'Current (0-30d)';
         let partyEsc = d.name.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m] || m));
         return `<tr>
-          <td class="text-white/50 font-mono text-xs">${i + 1}</td>
+          <td class="text-white/70 font-mono text-xs">${i + 1}</td>
           <td class="font-semibold">${partyEsc}</td>
           <td class="font-mono font-bold">${fmtCurrency(d.amount)}</td>
           <td class="text-white/60">${d.maxDays}d</td>
@@ -3579,7 +4158,9 @@
       let cmap = toCallLogMap(callLogs);
       let search = document.getElementById('callingSearch').value.toLowerCase().trim();
       let sortField = document.getElementById('callingSort').value;
-      let filtered = invoices.filter(i => i.status === 'Unpaid' && i.pendingAmount > 0 && i._overdueDays > 30);
+      // Same population as the KPI and tab badge: overdue >30 days, plus any
+      // invoice already worked even if it has not crossed 30 days yet.
+      let filtered = buildCallingList(invoices, cmap);
 
       // Apply column filters
       if (currentFilters.group !== '__all') {
@@ -3601,9 +4182,9 @@
 
       // Apply search
       if (search) {
-        filtered = filtered.filter(i => i.partyName.toLowerCase().includes(search) ||
-          i.invoiceNo.toLowerCase().includes(search) ||
-          i.groupName.toLowerCase().includes(search));
+        filtered = filtered.filter(i => String(i.partyName || '').toLowerCase().includes(search) ||
+          String(i.invoiceNo || '').toLowerCase().includes(search) ||
+          String(i.groupName || '').toLowerCase().includes(search));
       }
 
       // Apply call status sub-filter
@@ -3644,7 +4225,8 @@
         let log = cmap.get(inv.partyName);
         let callStatus = log ? log.currentStatus : 'Not Called';
         let history = log ? log.remarksHistory : [];
-        let drawerId = 'drawer-' + inv.invoiceNo.replace(/[^a-zA-Z0-9]/g, '_');
+        // Include the party in the DOM id: invoice numbers can repeat across parties.
+        let drawerId = 'drawer-' + (inv._key || invoiceKey(inv)).replace(/[^a-zA-Z0-9]/g, '_');
         let pName = htmlEscape(inv.partyName);
         let iNo = htmlEscape(inv.invoiceNo);
         let gName = htmlEscape(inv.groupName);
@@ -3658,15 +4240,15 @@
           <td class="font-mono text-sm">${iNo}</td>
           <td><span class="text-xs">${gName}</span></td>
           <td class="text-sm">${inv.dueDate ? fmtDate(inv.dueDate) : 'N/A'}</td>
-          <td class="text-center font-bold ${inv._overdueDays > 90 ? 'text-red-600' : ''}">${inv._overdueDays}d</td>
+          <td class="text-center font-bold ${inv._overdueDays >= 90 ? 'text-red-600' : ''}">${inv._overdueDays}d</td>
           <td><span class="text-xs font-bold px-2 py-0.5 rounded" style="background:${AGING_BUCKET_COLORS[AGING_BUCKET_LABELS.indexOf(inv._agingBucket)] || '#22c55e'}22;color:${AGING_BUCKET_COLORS[AGING_BUCKET_LABELS.indexOf(inv._agingBucket)] || '#22c55e'}">${inv._agingBucket}</span></td>
           <td class="font-mono text-sm">${fmtCurrency(inv.pendingAmount)}</td>
-          <td><span class="text-xs ${callStatus === 'Not Called' ? 'text-white/50' : 'text-green-600'}">${callStatus === 'Not Called' ? 'Pending (Not Called)' : callStatus === 'Spoke to Client' || callStatus === 'PTP - Promise to Pay' || callStatus === 'Completed' ? 'Completed' : htmlEscape(callStatus)}</span></td>
+          <td><span class="text-xs ${callStatus === 'Not Called' ? 'text-white/70' : 'text-green-600'}">${callStatus === 'Not Called' ? 'Pending (Not Called)' : callStatus === 'Spoke to Client' || callStatus === 'PTP - Promise to Pay' || callStatus === 'Completed' ? 'Completed' : htmlEscape(callStatus)}</span></td>
           <td class="whitespace-nowrap">
-            <button onclick="openStatusModal('${encodeURIComponent(inv.partyName)}')" class="btn-secondary text-xs px-2 py-1 mr-1" title="Update Status"><i class="fa-solid fa-pen"></i></button>
-            <button onclick="openWhatsApp('${encodeURIComponent(inv.partyName)}','${encodeURIComponent(inv.invoiceNo)}',${inv.pendingAmount},${inv._overdueDays},'${encodeURIComponent(inv.phone||'')}')" class="btn-secondary text-xs px-2 py-1 mr-1" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></button>
-            <button onclick="openEmail('${encodeURIComponent(inv.partyName)}','${encodeURIComponent(inv.invoiceNo)}',${inv.pendingAmount},${inv._overdueDays},'${encodeURIComponent(inv.email||'')}')" class="btn-secondary text-xs px-2 py-1 mr-1" title="Email"><i class="fa-solid fa-envelope"></i></button>
-            <button onclick="toggleDrawer('${drawerId}')" class="btn-secondary text-xs px-2 py-1" title="View History"><i class="fa-solid fa-chevron-down"></i></button>
+            <button onclick="openStatusModal('${encodeArg(inv.partyName)}')" class="btn-secondary text-xs px-2 py-1 mr-1" aria-label="Update call status for ${htmlEscape(inv.partyName)}" title="Update Status"><i class="fa-solid fa-pen" aria-hidden="true"></i></button>
+            <button onclick="openWhatsApp('${encodeArg(inv.partyName)}','${encodeArg(inv.invoiceNo)}',${Number(inv.pendingAmount) || 0},${Number(inv._overdueDays) || 0},'${encodeArg(inv.phone || '')}')" class="btn-secondary text-xs px-2 py-1 mr-1" aria-label="Send WhatsApp reminder for ${htmlEscape(inv.invoiceNo)}" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></button>
+            <button onclick="openEmail('${encodeArg(inv.partyName)}','${encodeArg(inv.invoiceNo)}',${Number(inv.pendingAmount) || 0},${Number(inv._overdueDays) || 0},'${encodeArg(inv.email || '')}')" class="btn-secondary text-xs px-2 py-1 mr-1" aria-label="Send email reminder for ${htmlEscape(inv.invoiceNo)}" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></button>
+            <button onclick="toggleDrawer('${drawerId}', this)" class="btn-secondary text-xs px-2 py-1" aria-expanded="false" aria-controls="${drawerId}" aria-label="View remarks history" title="View History"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
           </td>
         </tr>
         <tr id="${drawerId}" class="drawer-content">
@@ -3674,10 +4256,10 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
                 <p class="text-xs uppercase tracking-widest text-white/70 mb-2"><i class="fa-solid fa-clock-rotate-left mr-1"></i>Remarks History</p>
-                ${history.length === 0 ? '<p class="text-xs text-white/50">No remarks recorded yet.</p>' :
+                ${history.length === 0 ? '<p class="text-xs text-white/70">No remarks recorded yet.</p>' :
                   history.slice().reverse().map(r =>
                     `<div class="text-xs mb-2 border-l-2 border-brand-highlight pl-2">
-                      <span class="text-white/50">${htmlEscape(r.Timestamp || '')}</span>
+                      <span class="text-white/70">${htmlEscape(r.Timestamp || '')}</span>
                       <span class="text-white font-bold">[${htmlEscape(r.Agent || '')}]</span>
                       <span class="text-green-600">${htmlEscape(r.Status || '')}</span>
                       <p class="text-white/60 mt-0.5">${htmlEscape(r.Text || '')}</p>
@@ -3687,15 +4269,15 @@
               </div>
               <div>
                 <p class="text-xs uppercase tracking-widest text-white/70 mb-2"><i class="fa-solid fa-pen-to-square mr-1"></i>Quick Update</p>
-                <select id="qStatus-${drawerId}" class="w-full text-xs mb-2">
+                <select id="qStatus-${drawerId}" aria-label="Call status" class="w-full text-xs mb-2">
                   <option value="Not Called" ${callStatus === 'Not Called' ? 'selected' : ''}>Pending (Not Called)</option>
-                  <option value="Completed" ${callStatus === 'Spoke to Client' || callStatus === 'PTP - Promise to Pay' ? 'selected' : ''}>Completed</option>
+                  <option value="Completed" ${callStatus === 'Completed' || callStatus === 'Spoke to Client' || callStatus === 'PTP - Promise to Pay' ? 'selected' : ''}>Completed</option>
                   <option value="Follow-up" ${callStatus === 'Follow-up' ? 'selected' : ''}>Follow-up</option>
                   <option value="Disputed Bill" ${callStatus === 'Disputed Bill' ? 'selected' : ''}>Disputed</option>
                   <option value="Unreachable" ${callStatus === 'Unreachable' ? 'selected' : ''}>Unreachable</option>
                 </select>
-                <textarea id="qRemarks-${drawerId}" rows="2" class="w-full text-xs mb-2" placeholder="Quick remarks..."></textarea>
-                <button onclick="quickUpdate('${encodeURIComponent(inv.partyName)}', '${drawerId}')" class="btn-primary text-xs"><i class="fa-solid fa-floppy-disk mr-1"></i> Save</button>
+                <textarea id="qRemarks-${drawerId}" rows="2" aria-label="Quick remarks" class="w-full text-xs mb-2" placeholder="Quick remarks..."></textarea>
+                <button onclick="quickUpdate('${encodeArg(inv.partyName)}', '${encodeArg(drawerId)}')" class="btn-primary text-xs"><i class="fa-solid fa-floppy-disk mr-1" aria-hidden="true"></i> Save</button>
               </div>
             </div>
           </td>
@@ -3703,13 +4285,15 @@
       }).join('');
     }
 
-    function toggleDrawer(id) {
+    function toggleDrawer(id, btn) {
       let el = document.getElementById(id);
-      if (el) el.classList.toggle('open');
+      if (!el) return;
+      let open = el.classList.toggle('open');
+      if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     }
 
     async function quickUpdate(encodedParty, drawerId) {
-      let partyName = decodeURIComponent(encodedParty);
+      let partyName = decodeArg(encodedParty);
       let status = document.getElementById('qStatus-' + drawerId).value;
       let remarks = document.getElementById('qRemarks-' + drawerId).value.trim();
       await upsertCallLog(partyName, status, 'Agent', remarks);
@@ -3718,16 +4302,29 @@
     }
 
     async function exportCallingListExcel() {
+      try { await ensureXLSX(); } catch (err) { showToast('Excel library failed to load: ' + err.message, true); return; }
       let invoices = await getEnrichedInvoices();
       let callLogs = await getCallLogs();
       let cmap = toCallLogMap(callLogs);
       let allPayments = await dbReadAll(STORES.payments);
       let search = document.getElementById('callingSearch').value.toLowerCase().trim();
-      let items = invoices.filter(i => i.status === 'Unpaid' && i.pendingAmount > 0 && i._overdueDays > 30);
+      let items = buildCallingList(invoices, cmap);
+      if (currentFilters.group !== '__all') items = items.filter(i => i.groupName === currentFilters.group);
+      if (currentFilters.agingBucket !== '__all') items = items.filter(i => i._agingBucket === currentFilters.agingBucket);
       if (search) {
-        items = items.filter(i => i.partyName.toLowerCase().includes(search) ||
-          i.invoiceNo.toLowerCase().includes(search) ||
-          i.groupName.toLowerCase().includes(search));
+        items = items.filter(i => String(i.partyName || '').toLowerCase().includes(search) ||
+          String(i.invoiceNo || '').toLowerCase().includes(search) ||
+          String(i.groupName || '').toLowerCase().includes(search));
+      }
+      if (currentFilters.callStatus !== '__all') {
+        items = items.filter(i => {
+          let log = cmap.get(i.partyName);
+          let status = log ? log.currentStatus : 'Not Called';
+          if (currentFilters.callStatus === 'Completed') {
+            return status === 'Completed' || status === 'Spoke to Client' || status === 'PTP - Promise to Pay';
+          }
+          return status === currentFilters.callStatus;
+        });
       }
       if (currentCallingSubFilter !== '__all') {
         items = items.filter(i => {
@@ -3782,12 +4379,12 @@
         // Date columns: C (Invoice Date), I (Due Date)
         for (let c of [2, 8]) {
           let ref = XLSX.utils.encode_cell({ r: i - 1, c });
-          if (ws[ref] && ws[ref].t === 'n') ws[ref].z = 'dd-mmm-yy';
+          if (ws[ref] && (ws[ref].t === 'n' || ws[ref].t === 'd')) ws[ref].z = 'dd-mmm-yy';
         }
         // Amount columns: F (Invoice Amount), G (Pending Amount), H (Paid Amount)
         for (let c of [5, 6, 7]) {
           let ref = XLSX.utils.encode_cell({ r: i - 1, c });
-          if (ws[ref] && ws[ref].t === 'n') ws[ref].z = '#,##0.00';
+          if (ws[ref] && (ws[ref].t === 'n' || ws[ref].t === 'd')) ws[ref].z = '#,##0.00';
         }
       }
       XLSX.utils.book_append_sheet(wb, ws, 'Calling List');
@@ -3807,6 +4404,7 @@
     // ============================================================
     async function exportInvoiceAgingReport() {
       showToast('Generating Invoice Aging Report...');
+      try { await ensureXLSX(); } catch (err) { showToast('Excel library failed to load: ' + err.message, true); return; }
       let invoices = await getEnrichedInvoices();
       let callLogs = await getCallLogs();
       let cmap = toCallLogMap(callLogs);
@@ -3838,12 +4436,12 @@
         // Date columns: E (Invoice Date), F (Due Date)
         for (let c of [4, 5]) {
           let ref = XLSX.utils.encode_cell({ r: i - 1, c });
-          if (ws[ref] && ws[ref].t === 'n') ws[ref].z = 'dd-mmm-yy';
+          if (ws[ref] && (ws[ref].t === 'n' || ws[ref].t === 'd')) ws[ref].z = 'dd-mmm-yy';
         }
         // Amount columns: G (Original), H (Pending), I (Paid)
         for (let c of [6, 7, 8]) {
           let ref = XLSX.utils.encode_cell({ r: i - 1, c });
-          if (ws[ref] && ws[ref].t === 'n') ws[ref].z = '#,##0.00';
+          if (ws[ref] && (ws[ref].t === 'n' || ws[ref].t === 'd')) ws[ref].z = '#,##0.00';
         }
       }
       XLSX.utils.book_append_sheet(wb, ws, 'Invoice Aging');
@@ -3863,20 +4461,25 @@
     // ============================================================
     async function exportVendorPaymentTrends() {
       showToast('Generating Vendor Payment Trends...');
+      try { await ensureXLSX(); } catch (err) { showToast('Excel library failed to load: ' + err.message, true); return; }
       let payments = await dbReadAll(STORES.payments);
       let groupBy = {};
       for (let p of payments) {
         let key = p.partyName || 'Unknown';
-        if (!groupBy[key]) groupBy[key] = { party: key, total: 0, count: 0, months: {}, lastDate: null };
-        groupBy[key].total += p.amount;
-        groupBy[key].count++;
+        let amount = Number(p.amount) || 0;
         let d = new Date(p.date || p.createdAt);
-        let monthKey = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
-        groupBy[key].months[monthKey] = (groupBy[key].months[monthKey] || 0) + p.amount;
-        if (!groupBy[key].lastDate || d > groupBy[key].lastDate) groupBy[key].lastDate = d;
+        let validDate = !isNaN(d.getTime());
+        if (!groupBy[key]) groupBy[key] = { party: key, total: 0, count: 0, months: {}, lastDate: null };
+        groupBy[key].total += amount;
+        groupBy[key].count++;
+        if (validDate) {
+          let monthKey = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+          groupBy[key].months[monthKey] = (groupBy[key].months[monthKey] || 0) + amount;
+          if (!groupBy[key].lastDate || d > groupBy[key].lastDate) groupBy[key].lastDate = d;
+        }
       }
       let allMonths = [...new Set(Object.values(groupBy).flatMap(g => Object.keys(g.months)))].sort();
-      let header = ['S.No', 'Party Name', 'Total Paid (₹)', 'Invoice Count', 'Last Payment Date', ...allMonths];
+      let header = ['S.No', 'Party Name', 'Total Paid (₹)', 'Payment Count', 'Last Payment Date', ...allMonths];
       let rows = [header];
       Object.values(groupBy).sort((a, b) => b.total - a.total).forEach((g, idx) => {
         let row = [idx + 1, g.party, g.total, g.count, g.lastDate ? new Date(g.lastDate) : null];
@@ -3889,14 +4492,14 @@
       for (let i = 2; i <= rows.length; i++) {
         // Last payment date column (E, index 4)
         let ref = XLSX.utils.encode_cell({ r: i - 1, c: 4 });
-        if (ws[ref] && ws[ref].t === 'n') ws[ref].z = 'dd-mmm-yy';
+        if (ws[ref] && (ws[ref].t === 'n' || ws[ref].t === 'd')) ws[ref].z = 'dd-mmm-yy';
         // Total Paid column (C, index 2)
         ref = XLSX.utils.encode_cell({ r: i - 1, c: 2 });
-        if (ws[ref] && ws[ref].t === 'n') ws[ref].z = '#,##0.00';
+        if (ws[ref] && (ws[ref].t === 'n' || ws[ref].t === 'd')) ws[ref].z = '#,##0.00';
         // Monthly amount columns (starting at index 5)
         for (let c = 5; c < 5 + monthColCount; c++) {
           ref = XLSX.utils.encode_cell({ r: i - 1, c });
-          if (ws[ref] && ws[ref].t === 'n') ws[ref].z = '#,##0.00';
+          if (ws[ref] && (ws[ref].t === 'n' || ws[ref].t === 'd')) ws[ref].z = '#,##0.00';
         }
       }
       XLSX.utils.book_append_sheet(wb, ws, 'Payment Trends');
@@ -3937,9 +4540,9 @@
             return false;
           }
         }
-        if (search && !inv.partyName.toLowerCase().includes(search) &&
-          !inv.invoiceNo.toLowerCase().includes(search) &&
-          !inv.groupName.toLowerCase().includes(search)) return false;
+        if (search && !String(inv.partyName || '').toLowerCase().includes(search) &&
+          !String(inv.invoiceNo || '').toLowerCase().includes(search) &&
+          !String(inv.groupName || '').toLowerCase().includes(search)) return false;
         return true;
       });
 
@@ -3957,11 +4560,12 @@
 
       let tbody = document.getElementById('ledgerBody');
       if (filtered.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="11" class="text-center text-white/50">No records found</td></tr>';
+        tbody.innerHTML = '<tr><td colspan="11" class="text-center text-white/70">No records found</td></tr>';
         return;
       }
 
-      tbody.innerHTML = filtered.map(inv => {
+      let visible = filtered.slice(0, ledgerRenderLimit);
+      tbody.innerHTML = visible.map(inv => {
         let log = cmap.get(inv.partyName);
         let callStatus = log ? log.currentStatus : 'Not Called';
         let rowClass = '';
@@ -3978,7 +4582,7 @@
 
         let statusCell;
         if (inv.status === 'Paid') {
-          let invPayments = allPayments.filter(p => p.invoiceNo === inv.invoiceNo).sort((a, b) => new Date(b.date || b.createdAt) - new Date(a.date || a.createdAt));
+          let invPayments = allPayments.filter(p => paymentMatchesInvoice(p, inv)).sort((a, b) => new Date(b.date || b.createdAt) - new Date(a.date || a.createdAt));
           let lastRemark = invPayments.length > 0 ? htmlEscape(invPayments[0].remark || 'Paid') : 'Paid';
           statusCell = `<span class="text-xs text-green-600/80 italic">${lastRemark}</span>`;
         } else {
@@ -3990,14 +4594,27 @@
           <td><span class="text-xs">${gName}</span></td>
           <td class="text-sm">${inv.invoiceDate ? fmtDate(inv.invoiceDate) : 'N/A'}</td>
           <td class="text-sm">${inv.dueDate ? fmtDate(inv.dueDate) : 'N/A'}</td>
-          <td>${inv.status === 'Paid' ? '<span class="text-white/30">—</span>' : `<span class="text-xs font-bold px-2 py-0.5 rounded" style="background:${bucketColor}22;color:${bucketColor}">${inv._agingBucket}</span>`}</td>
-          <td class="text-center ${inv._overdueDays > 90 ? 'text-red-600 font-bold' : ''}">${inv.status === 'Paid' ? '—' : inv._overdueDays + 'd'}</td>
+          <td>${inv.status === 'Paid' ? '<span class="text-white/50">—</span>' : `<span class="text-xs font-bold px-2 py-0.5 rounded" style="background:${bucketColor}22;color:${bucketColor}">${inv._agingBucket}</span>`}</td>
+          <td class="text-center ${inv._overdueDays >= 90 ? 'text-red-600 font-bold' : ''}">${inv.status === 'Paid' ? '—' : inv._overdueDays + 'd'}</td>
           <td class="font-mono text-sm">${fmtCurrency(inv.originalAmount)}</td>
           <td class="font-mono text-sm">${fmtCurrency(inv.pendingAmount)}</td>
           <td><span class="badge-${inv.status === 'Paid' ? 'paid' : 'unpaid'} px-2 py-0.5 rounded text-xs font-bold">${inv.status}</span></td>
           <td>${statusCell}</td>
         </tr>`;
       }).join('');
+
+      if (filtered.length > visible.length) {
+        let remaining = filtered.length - visible.length;
+        tbody.insertAdjacentHTML('beforeend',
+          `<tr><td colspan="11" class="text-center py-3">
+            <button onclick="showMoreLedger()" class="btn-secondary text-xs">Show ${Math.min(200, remaining)} more (${remaining} remaining)</button>
+          </td></tr>`);
+      }
+    }
+
+    function showMoreLedger() {
+      ledgerRenderLimit += 200;
+      renderLedger();
     }
 
     // ============================================================
@@ -4005,6 +4622,7 @@
     // ============================================================
     async function exportCSV() {
       showToast('Preparing CSV export...');
+      if (typeof Papa === 'undefined') { showToast('CSV library failed to load. Check your connection.', true); return; }
       let invoices = await getEnrichedInvoices();
       let callLogs = await getCallLogs();
       let cmap = toCallLogMap(callLogs);
@@ -4023,9 +4641,15 @@
           'Pending Amount': inv.pendingAmount,
           'Status': inv.status,
           'Call Status': log ? (log.currentStatus === 'Not Called' ? 'Pending (Not Called)' : log.currentStatus === 'Spoke to Client' || log.currentStatus === 'PTP - Promise to Pay' ? 'Completed' : log.currentStatus) : 'Pending (Not Called)',
+          'Risk Level': inv.riskLevel || '',
+          'Remarks': inv.remarks || '',
           'Phone': inv.phone || '',
           'Email': inv.email || '',
         };
+      }).map(row => {
+        let safe = {};
+        Object.keys(row).forEach(k => { safe[k] = sanitizeCsvCell(row[k]); });
+        return safe;
       });
 
       let csv = Papa.unparse(rows);
@@ -4044,8 +4668,10 @@
     // ============================================================
     async function exportPDF() {
       showToast('Generating PDF...');
-      const { jsPDF } = window.jspdf;
-      let doc = new jsPDF('landscape', 'mm', 'a4');
+      let JsPDFCtor;
+      try { JsPDFCtor = await ensureJsPDF(); }
+      catch (err) { showToast('PDF library failed to load: ' + err.message, true); return; }
+      let doc = new JsPDFCtor('landscape', 'mm', 'a4');
       let invoices = await getEnrichedInvoices();
       let callLogs = await getCallLogs();
       let payments = await dbReadAll(STORES.payments);
@@ -4090,10 +4716,10 @@
       y += 8;
 
       let kpiData = [
-        ['Total Outstanding', fmtCurrency(agg.totalOutstanding)],
-        ['Total Collected', fmtCurrency(agg.totalCollected)],
+        ['Total Outstanding', pdfCurrency(agg.totalOutstanding)],
+        ['Total Collected', pdfCurrency(agg.totalCollected)],
         ['Pending Invoices', agg.pendingCount.toString()],
-        ['90+ Days Aging', fmtCurrency(agg.agingBuckets['90+ Days'] || 0)],
+        ['90+ Days Aging', pdfCurrency(agg.agingBuckets['90+ Days'] || 0)],
         ['Total Invoices', agg.totalInvoiceCount.toString()],
         ['Paid Invoices', agg.totalPaidCount.toString()],
         ['Total Parties', agg.totalParties.toString()],
@@ -4130,16 +4756,16 @@
       let bucketRows = AGING_BUCKET_LABELS.map((l, i) => {
         let amt = agg.agingBuckets[l] || 0;
         let pct = bucketTotal > 0 ? ((amt / bucketTotal) * 100).toFixed(1) : '0.0';
-        return [l, fmtCurrency(amt), pct + '%'];
+        return [l, pdfCurrency(amt), pct + '%'];
       });
-      bucketRows.push(['Total', fmtCurrency(bucketTotal), '100.0%']);
+      bucketRows.push(['Total', pdfCurrency(bucketTotal), '100.0%']);
 
       doc.autoTable({
         startY: y,
         body: bucketRows,
         columns: [
           { header: 'Aging Bucket', dataKey: 0 },
-          { header: 'Outstanding (₹)', dataKey: 1 },
+          { header: 'Outstanding (Rs.)', dataKey: 1 },
           { header: '% of Total', dataKey: 2 },
         ],
         theme: 'grid',
@@ -4153,7 +4779,7 @@
         didParseCell: (data) => {
           if (data.row.index === bucketRows.length - 1) {
             data.cell.styles.fontStyle = 'bold';
-            data.cell.styles.fillColor = [243, 198, 35, 0.15];
+            data.cell.styles.fillColor = [253, 246, 219];
           }
         },
       });
@@ -4166,8 +4792,8 @@
       y += 8;
 
       let top10Rows = (agg.sortedExposure || []).slice(0, 10).map((d, i) => {
-        let bucketIdx = d.maxDays > 90 ? 3 : d.maxDays > 60 ? 2 : d.maxDays > 30 ? 1 : 0;
-        return [(i + 1).toString(), d.name, fmtCurrency(d.amount), d.maxDays + 'd', AGING_BUCKET_LABELS[bucketIdx], d.count.toString()];
+        let bucketIdx = d.maxDays >= 90 ? 3 : d.maxDays >= 61 ? 2 : d.maxDays >= 31 ? 1 : 0;
+        return [(i + 1).toString(), d.name, pdfCurrency(d.amount), d.maxDays + 'd', AGING_BUCKET_LABELS[bucketIdx], d.count.toString()];
       });
 
       doc.autoTable({
@@ -4176,7 +4802,7 @@
         columns: [
           { header: '#', dataKey: 0 },
           { header: 'Party Name', dataKey: 1 },
-          { header: 'Outstanding (₹)', dataKey: 2 },
+          { header: 'Outstanding (Rs.)', dataKey: 2 },
           { header: 'Max Overdue', dataKey: 3 },
           { header: 'Aging Bucket', dataKey: 4 },
           { header: 'Invoices', dataKey: 5 },
@@ -4211,7 +4837,7 @@
             inv.invoiceNo,
             inv._overdueDays + 'd',
             inv._agingBucket,
-            fmtCurrency(inv.pendingAmount),
+            pdfCurrency(inv.pendingAmount),
             inv.status,
             cs
           ];
@@ -4219,7 +4845,7 @@
 
         doc.autoTable({
           startY: y,
-          head: [['Party Name', 'Invoice No', 'Overdue', 'Aging Bucket', 'Pending (₹)', 'Status', 'Call Status']],
+          head: [['Party Name', 'Invoice No', 'Overdue', 'Aging Bucket', 'Pending (Rs.)', 'Status', 'Call Status']],
           body: tableData,
           theme: 'grid',
           headStyles: { fillColor: [...COLORS.dark], textColor: [...COLORS.white], fontSize: 7, fontStyle: 'bold' },
@@ -4258,10 +4884,22 @@
     // TAB SWITCHING
     // ============================================================
     function switchTab(tab) {
-      document.querySelectorAll('.tab-panel').forEach(p => p.style.display = 'none');
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.getElementById('panel' + tab.charAt(0).toUpperCase() + tab.slice(1)).style.display = 'block';
-      document.getElementById('tab' + tab.charAt(0).toUpperCase() + tab.slice(1)).classList.add('active');
+      document.querySelectorAll('.tab-panel').forEach(p => {
+        p.style.display = 'none';
+        p.setAttribute('aria-hidden', 'true');
+      });
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-selected', 'false');
+        b.tabIndex = -1;
+      });
+      let panel = document.getElementById('panel' + tab.charAt(0).toUpperCase() + tab.slice(1));
+      let btn = document.getElementById('tab' + tab.charAt(0).toUpperCase() + tab.slice(1));
+      panel.style.display = 'block';
+      panel.setAttribute('aria-hidden', 'false');
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+      btn.tabIndex = 0;
 
       if (tab === 'calling') renderCallingList();
       else if (tab === 'ledger') renderLedger();
@@ -4270,13 +4908,16 @@
     }
 
     async function updateTabBadges() {
-      let invoices = await getEnrichedInvoices();
-      let payments = await dbReadAll(STORES.payments);
+      let [invoices, callLogs, payments] = await Promise.all([
+        getEnrichedInvoices(),
+        getCallLogs(),
+        dbReadAll(STORES.payments)
+      ]);
       let badgeLedger = document.getElementById('badgeLedger');
       let badgePayment = document.getElementById('badgePayment');
       let badgeCalling = document.getElementById('badgeCalling');
       let ledgerCount = invoices.filter(i => i.status !== 'Paid').length;
-      let callingCount = invoices.filter(i => i._overdueDays > 30 && i.status === 'Unpaid' && i.pendingAmount > 0).length;
+      let callingCount = buildCallingList(invoices, callLogs).length;
       if (ledgerCount > 0) { badgeLedger.textContent = ledgerCount; badgeLedger.classList.remove('hidden'); } else badgeLedger.classList.add('hidden');
       if (payments.length > 0) { badgePayment.textContent = payments.length; badgePayment.classList.remove('hidden'); } else badgePayment.classList.add('hidden');
       if (callingCount > 0) { badgeCalling.textContent = callingCount; badgeCalling.classList.remove('hidden'); } else badgeCalling.classList.add('hidden');
@@ -4292,16 +4933,19 @@
       document.querySelectorAll('.sk').forEach(el => el.classList.remove('sk-active'));
     }
 
-    async function refreshDashboard() {
-      showSkeletons();
+    let refreshToken = 0;
+    async function refreshDashboard(showSkeleton = true) {
+      let token = ++refreshToken;
+      if (showSkeleton) showSkeletons();
       try {
         // microtask to let browser paint skeletons before blocking on DB
-        await new Promise(r => setTimeout(r, 20));
+        if (showSkeleton) await new Promise(r => setTimeout(r, 20));
         let [invoices, callLogs, payments] = await Promise.all([
           getEnrichedInvoices(),
           getCallLogs(),
           dbReadAll(STORES.payments)
         ]);
+        if (token !== refreshToken) return; // a newer refresh superseded this one
         let cmap = toCallLogMap(callLogs);
 
         // Update group filter
@@ -4310,6 +4954,10 @@
         let currentGroupVal = groupSel.value;
         groupSel.innerHTML = '<option value="__all">All Groups</option>' +
           groups.map(g => `<option value="${htmlEscape(g)}">${htmlEscape(g)}</option>`).join('');
+        if (currentGroupVal !== '__all' && !groups.includes(currentGroupVal)) {
+          currentGroupVal = '__all';
+          currentFilters.group = '__all';
+        }
         groupSel.value = currentGroupVal;
 
         // Apply filters
@@ -4322,21 +4970,25 @@
         document.getElementById('dashboardContent').style.display = hasData ? 'block' : 'none';
         document.getElementById('advancedMetricsSection').style.display = hasData ? 'grid' : 'none';
 
+        // Payments must respect the same filters as invoices, otherwise the KPIs mix
+        // one group's receivables with another group's collections.
+        let filteredKeys = new Set(filtered.map(i => i._key || invoiceKey(i)));
+        let filteredPairs = new Set(filtered.map(i => i.partyName + '\u0000' + i.invoiceNo));
+        let filteredPayments = payments.filter(p => {
+          if (p.invoiceKey) return filteredKeys.has(p.invoiceKey);
+          return filteredPairs.has((p.partyName || '') + '\u0000' + p.invoiceNo);
+        });
+
         // KPI
-        let agg = computeAggregations(filtered, payments);
-        // Override callingListCount to match inclusive filter (disputed/imported invoices too)
-        agg.callingListCount = filtered.filter(i => i.status === 'Unpaid' && i.pendingAmount > 0).filter(i => {
-          let log = cmap.get(i.partyName);
-          let hasLog = !!(log && log.currentStatus !== 'Not Called');
-          return i._overdueDays > 30 || hasLog;
-        }).length;
+        let agg = computeAggregations(filtered, filteredPayments);
+        agg.callingListCount = buildCallingList(filtered, cmap).length;
         let today = new Date();
-        agg.todayCollected = payments
+        agg.todayCollected = filteredPayments
           .filter(p => {
             let pd = new Date(p.date || p.createdAt);
             return pd.getFullYear() === today.getFullYear() && pd.getMonth() === today.getMonth() && pd.getDate() === today.getDate();
           })
-          .reduce((s, p) => s + p.amount, 0);
+          .reduce((s, p) => s + Number(p.amount || 0), 0);
         renderKPI(agg);
 
         // Aging Bucket Summary (uses filtered data to stay consistent with KPIs)
@@ -4362,7 +5014,7 @@
         console.error('refreshDashboard error:', err);
         showToast('Error refreshing dashboard: ' + err.message, true);
       } finally {
-        hideSkeletons();
+        if (token === refreshToken) hideSkeletons();
       }
     }
 
@@ -4371,7 +5023,8 @@
     // ============================================================
     function setDefaultPaymentDate() {
       let el = document.getElementById('paymentDate');
-      if (el) el.value = new Date().toISOString().split('T')[0];
+      // Do not wipe a date the user already chose.
+      if (el && !el.value) el.value = todayStr();
     }
 
     document.addEventListener('DOMContentLoaded', () => {
@@ -4400,8 +5053,8 @@
     document.querySelectorAll('.modal-overlay').forEach(el => {
       el.addEventListener('click', (e) => {
         if (e.target === el) {
-          el.classList.remove('active');
           if (el.id === 'previewModal') closePreviewModal();
+          else closeModal(el.id);
         }
       });
     });
@@ -4413,6 +5066,42 @@
       try {
         await openDB();
         await migrateEscapedPartyNames();
+        enhanceDialogs();
+        setupCrossTabSync();
+        // Ask the browser not to evict this origin's IndexedDB under storage pressure.
+        if (navigator.storage && navigator.storage.persist) {
+          navigator.storage.persist().catch(() => {});
+        }
+        // Table semantics and tab ARIA for assistive technology.
+        document.querySelectorAll('table thead th').forEach(th => {
+          if (!th.hasAttribute('scope')) th.setAttribute('scope', 'col');
+        });
+        let tabList = document.querySelector('.tab-btn');
+        if (tabList && tabList.parentElement) tabList.parentElement.setAttribute('role', 'tablist');
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+          btn.setAttribute('role', 'tab');
+          btn.setAttribute('aria-selected', btn.classList.contains('active') ? 'true' : 'false');
+          let panel = document.getElementById(btn.id.replace(/^tab/, 'panel'));
+          if (panel) {
+            panel.setAttribute('role', 'tabpanel');
+            panel.setAttribute('aria-labelledby', btn.id);
+            btn.setAttribute('aria-controls', panel.id);
+          }
+        });
+        let tabListEl = document.querySelector('[role="tablist"]');
+        if (tabListEl) {
+          tabListEl.addEventListener('keydown', function (e) {
+            if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+            let tabs = Array.prototype.slice.call(tabListEl.querySelectorAll('[role="tab"]'));
+            let idx = tabs.indexOf(document.activeElement);
+            if (idx === -1) return;
+            e.preventDefault();
+            let next = e.key === 'ArrowRight' ? (idx + 1) % tabs.length : (idx - 1 + tabs.length) % tabs.length;
+            let tabName = tabs[next].id.replace(/^tab/, '').toLowerCase();
+            switchTab(tabName);
+            tabs[next].focus();
+          });
+        }
         showToast('Dashboard loaded. Upload Tally CSV to begin.');
         await refreshDashboard();
       } catch (err) {
@@ -4423,40 +5112,58 @@
 
     // One-time migration: unescape HTML entities in previously stored party names
     async function migrateEscapedPartyNames() {
+      const unescape = (s) => String(s)
+        .replace(/&amp;/g, '&')
+        .replace(/&lt;/g, '<')
+        .replace(/&gt;/g, '>')
+        .replace(/&quot;/g, '"')
+        .replace(/&#39;/g, "'")
+        .replace(/&#x27;/g, "'");
+
       let invoices = await dbReadAll(STORES.invoices);
-      let changed = 0;
+      let invWrites = [];
+      let invDeletes = [];
       for (let inv of invoices) {
         if (typeof inv.partyName !== 'string') continue;
-        let unescaped = inv.partyName
-          .replace(/&amp;/g, '&')
-          .replace(/&lt;/g, '<')
-          .replace(/&gt;/g, '>')
-          .replace(/&quot;/g, '"')
-          .replace(/&#39;/g, "'")
-          .replace(/&#x27;/g, "'");
+        let unescaped = unescape(inv.partyName);
         if (unescaped !== inv.partyName) {
+          let oldKey = inv._key || invoiceKey(inv);
           inv.partyName = unescaped;
-          await dbWrite(STORES.invoices, inv);
-          changed++;
+          inv._key = invoiceKey(inv);
+          invDeletes.push(oldKey);
+          invWrites.push(inv);
         }
       }
-      // Also migrate callLogs if they reference escaped party names
+      for (let key of invDeletes) await dbDelete(STORES.invoices, key);
+      if (invWrites.length > 0) await dbWrite(STORES.invoices, invWrites);
+
       let callLogs = await dbReadAll(STORES.callLogs);
+      let logWrites = [];
+      let logDeletes = [];
       for (let log of callLogs) {
         if (typeof log.partyName !== 'string') continue;
-        let unescaped = log.partyName
-          .replace(/&amp;/g, '&')
-          .replace(/&lt;/g, '<')
-          .replace(/&gt;/g, '>')
-          .replace(/&quot;/g, '"')
-          .replace(/&#39;/g, "'")
-          .replace(/&#x27;/g, "'");
+        let unescaped = unescape(log.partyName);
         if (unescaped !== log.partyName) {
+          logDeletes.push(log.partyName);
           log.partyName = unescaped;
-          await dbWrite(STORES.callLogs, log);
-          changed++;
+          logWrites.push(log);
         }
       }
+      for (let name of logDeletes) await dbDelete(STORES.callLogs, name);
+      if (logWrites.length > 0) await dbWrite(STORES.callLogs, logWrites);
+
+      let payments = await dbReadAll(STORES.payments);
+      let pmtWrites = [];
+      for (let p of payments) {
+        if (typeof p.partyName !== 'string') continue;
+        let unescaped = unescape(p.partyName);
+        if (unescaped !== p.partyName || !p.invoiceKey) {
+          p.partyName = unescaped;
+          p.invoiceKey = p.partyName + '\u0000' + p.invoiceNo;
+          pmtWrites.push(p);
+        }
+      }
+      if (pmtWrites.length > 0) await dbWrite(STORES.payments, pmtWrites);
     }
 
     document.addEventListener('DOMContentLoaded', () => {
@@ -4465,13 +5172,13 @@
     });
   </script>
 
-  <footer class="text-center text-xs text-white/40 pb-6 space-y-6">
+  <footer class="text-center text-xs text-white/60 pb-6 space-y-6">
     <p>This Dashboard is maintained by <a href="https://www.linkedin.com/in/inakmm" class="text-brand-highlight hover:underline" target="_blank" rel="noopener">Anjani Kumar Mishra</a> · Built by <a href="https://f9xr.org" class="text-brand-highlight hover:underline" target="_blank" rel="noopener">F9XR Team</a></p>
 
-    <details open="" class="max-w-4xl mx-auto pt-4 border-t border-white/10">
-      <summary class="cursor-pointer flex items-center justify-between gap-2 text-[10px] font-bold uppercase tracking-[0.2em] text-white/40 mb-5 hover:text-white/60 transition-colors list-none [&amp;::-webkit-details-marker]:hidden">
+    <details class="max-w-4xl mx-auto pt-4 border-t border-white/10">
+      <summary class="cursor-pointer flex items-center justify-between gap-2 text-[10px] font-bold uppercase tracking-[0.2em] text-white/60 mb-5 hover:text-white/60 transition-colors list-none [&amp;::-webkit-details-marker]:hidden">
         <span>Featured on</span>
-        <i class="fa-solid fa-chevron-down text-xs text-white/30"></i>
+        <i class="fa-solid fa-chevron-down text-xs text-white/50"></i>
       </summary>
       <div class="featured-marquee">
         <div class="featured-marquee-track">
@@ -4776,5 +5483,33 @@
       </div>
     </details>
   </footer>
+
+  <div id="analyticsConsent" class="no-print" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:90000;max-width:720px;margin:0 auto;background:#1c1c1c;border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:14px 16px;color:#f5f5f5;font-size:13px;line-height:1.5;box-shadow:0 12px 40px rgba(0,0,0,.45)">
+    <p style="margin:0 0 10px">This page uses Google Analytics to understand visits. Your uploaded invoice and payment data never leaves this browser. Analytics is optional and off until you accept.</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button id="consentAccept" type="button" style="background:#f3c623;color:#111;border:0;border-radius:7px;padding:8px 14px;font-weight:700;cursor:pointer">Accept analytics</button>
+      <button id="consentDecline" type="button" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:7px;padding:8px 14px;cursor:pointer">No thanks</button>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var KEY = 'skylimit-analytics-consent';
+      var el = document.getElementById('analyticsConsent');
+      var choice = null;
+      try { choice = localStorage.getItem(KEY); } catch (e) { /* ignore */ }
+      if (!el) return;
+      if (choice === 'granted' || choice === 'denied') { el.remove(); return; }
+      el.hidden = false;
+      document.getElementById('consentAccept').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'granted'); } catch (e) { /* ignore */ }
+        if (window.__loadAnalytics) window.__loadAnalytics();
+        el.remove();
+      });
+      document.getElementById('consentDecline').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'denied'); } catch (e) { /* ignore */ }
+        el.remove();
+      });
+    })();
+  </script>
 
 </body></html>
