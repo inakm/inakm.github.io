@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T05:10:14.743Z",
+  "generated": "2026-12-04T06:01:49.257Z",
   "username": "inakm",
   "user": {
     "login": "inakm",
@@ -32,7 +32,7 @@
       "language": "HTML",
       "stars": 3,
       "forks": 0,
-      "pushedAt": "2026-12-02T11:01:36Z",
+      "pushedAt": "2026-12-03T05:10:15Z",
       "homepage": "https://inakm.github.io/"
     },
     {
@@ -88,6 +88,54 @@
   ],
   "activity": [
     {
+      "repo": "f9xr/yoprompts",
+      "repoUrl": "https://github.com/f9xr/yoprompts",
+      "date": "2026-12-02T16:17:37Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/yoprompts",
+      "repoUrl": "https://github.com/f9xr/yoprompts",
+      "date": "2026-12-02T16:00:46Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "inakm/inakm.github.io",
+      "repoUrl": "https://github.com/inakm/inakm.github.io",
+      "date": "2026-12-02T11:01:37Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/articles",
+      "repoUrl": "https://github.com/f9xr/articles",
+      "date": "2026-12-02T10:59:33Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "ttearncrypto/ttearncrypto.github.io",
+      "repoUrl": "https://github.com/ttearncrypto/ttearncrypto.github.io",
+      "date": "2026-12-02T10:48:18Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "ttearncrypto/thedesisikka",
+      "repoUrl": "https://github.com/ttearncrypto/thedesisikka",
+      "date": "2026-12-02T09:55:52Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
       "repo": "f9xr/troolify",
       "repoUrl": "https://github.com/f9xr/troolify",
       "date": "2026-12-02T11:05:35Z",
@@ -134,54 +182,6 @@
       "type": "PushEvent",
       "text": "Pushed 1 commit to",
       "detail": ""
-    },
-    {
-      "repo": "ttearncrypto/thedesisikka",
-      "repoUrl": "https://github.com/ttearncrypto/thedesisikka",
-      "date": "2026-11-28T05:22:36Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/dev9b",
-      "repoUrl": "https://github.com/f9xr/dev9b",
-      "date": "2026-11-27T17:29:10Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/dev9b",
-      "repoUrl": "https://github.com/f9xr/dev9b",
-      "date": "2026-11-27T17:24:19Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/articles",
-      "repoUrl": "https://github.com/f9xr/articles",
-      "date": "2026-11-27T17:20:13Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/articles",
-      "repoUrl": "https://github.com/f9xr/articles",
-      "date": "2026-11-27T10:53:14Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/articles",
-      "repoUrl": "https://github.com/f9xr/articles",
-      "date": "2026-11-27T14:46:01Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
     }
   ],
   "contributions": {
@@ -189,7 +189,7 @@
     "source": "scrape",
     "label": "Contributions in the last year",
     "from": "2025-11-30",
-    "to": "2026-12-03",
+    "to": "2026-12-04",
     "total": 739,
     "max": 39,
     "weeks": [
