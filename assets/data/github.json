@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T16:49:44.586Z",
+  "generated": "2026-12-09T19:03:35.028Z",
   "username": "inakm",
   "user": {
     "login": "inakm",
@@ -32,7 +32,7 @@
       "language": "HTML",
       "stars": 3,
       "forks": 0,
-      "pushedAt": "2026-12-07T17:10:10Z",
+      "pushedAt": "2026-12-08T16:49:46Z",
       "homepage": "https://inakm.github.io/"
     },
     {
@@ -87,6 +87,22 @@
     }
   ],
   "activity": [
+    {
+      "repo": "f9xr/yoprompts",
+      "repoUrl": "https://github.com/f9xr/yoprompts",
+      "date": "2026-12-09T03:15:48Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/quotyy",
+      "repoUrl": "https://github.com/f9xr/quotyy",
+      "date": "2026-12-09T03:13:04Z",
+      "type": "MemberEvent",
+      "text": "Added a collaborator to",
+      "detail": ""
+    },
     {
       "repo": "f9xr/f9xr",
       "repoUrl": "https://github.com/f9xr/f9xr",
@@ -166,22 +182,6 @@
       "type": "PushEvent",
       "text": "Pushed 1 commit to",
       "detail": ""
-    },
-    {
-      "repo": "inakm/inakm.github.io",
-      "repoUrl": "https://github.com/inakm/inakm.github.io",
-      "date": "2026-12-02T11:01:37Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/articles",
-      "repoUrl": "https://github.com/f9xr/articles",
-      "date": "2026-12-02T10:59:33Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
     }
   ],
   "contributions": {
@@ -189,7 +189,7 @@
     "source": "scrape",
     "label": "Contributions in the last year",
     "from": "2025-12-07",
-    "to": "2026-12-08",
+    "to": "2026-12-09",
     "total": 711,
     "max": 39,
     "weeks": [
