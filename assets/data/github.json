@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T20:50:46.279Z",
+  "generated": "2026-12-13T20:00:23.527Z",
   "username": "inakm",
   "user": {
     "login": "inakm",
@@ -12,7 +12,7 @@
     "createdAt": "2023-02-24T22:43:10Z"
   },
   "stats": {
-    "publicRepos": 11,
+    "publicRepos": 10,
     "totalStars": 3,
     "totalForks": 0,
     "followers": 10,
@@ -32,7 +32,7 @@
       "language": "HTML",
       "stars": 3,
       "forks": 0,
-      "pushedAt": "2026-12-11T22:03:48Z",
+      "pushedAt": "2026-12-12T20:50:47Z",
       "homepage": "https://inakm.github.io/"
     },
     {
@@ -83,10 +83,34 @@
       "stars": 0,
       "forks": 0,
       "pushedAt": "2026-08-27T13:15:55Z",
-      "homepage": ""
+      "homepage": "https://inakm.github.io/skylimit-telecalling-dash/"
     }
   ],
   "activity": [
+    {
+      "repo": "free-git-hosting/free-git-hosting.github.io",
+      "repoUrl": "https://github.com/free-git-hosting/free-git-hosting.github.io",
+      "date": "2026-12-13T07:12:26Z",
+      "type": "ForkEvent",
+      "text": "Forked",
+      "detail": ""
+    },
+    {
+      "repo": "ttearncrypto/thedesisikka",
+      "repoUrl": "https://github.com/ttearncrypto/thedesisikka",
+      "date": "2026-12-12T12:09:31Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/dev9b",
+      "repoUrl": "https://github.com/f9xr/dev9b",
+      "date": "2026-12-12T04:00:25Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
     {
       "repo": "f9xr/dev9b",
       "repoUrl": "https://github.com/f9xr/dev9b",
@@ -158,78 +182,17 @@
       "type": "PushEvent",
       "text": "Pushed 1 commit to",
       "detail": ""
-    },
-    {
-      "repo": "f9xr/dev9b",
-      "repoUrl": "https://github.com/f9xr/dev9b",
-      "date": "2026-12-06T17:24:50Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/vajraxe",
-      "repoUrl": "https://github.com/f9xr/vajraxe",
-      "date": "2026-12-06T10:06:38Z",
-      "type": "CreateEvent",
-      "text": "Created branch main in",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/vajraxe",
-      "repoUrl": "https://github.com/f9xr/vajraxe",
-      "date": "2026-12-06T10:05:04Z",
-      "type": "MemberEvent",
-      "text": "Added a collaborator to",
-      "detail": ""
     }
   ],
   "contributions": {
     "available": true,
     "source": "scrape",
     "label": "Contributions in the last year",
-    "from": "2025-12-07",
-    "to": "2026-12-12",
-    "total": 711,
+    "from": "2025-12-14",
+    "to": "2026-12-13",
+    "total": 707,
     "max": 39,
     "weeks": [
-      [
-        {
-          "d": "2025-12-07",
-          "c": 2,
-          "l": 1
-        },
-        {
-          "d": "2025-12-08",
-          "c": 0,
-          "l": 0
-        },
-        {
-          "d": "2025-12-09",
-          "c": 0,
-          "l": 0
-        },
-        {
-          "d": "2025-12-10",
-          "c": 0,
-          "l": 0
-        },
-        {
-          "d": "2025-12-11",
-          "c": 1,
-          "l": 1
-        },
-        {
-          "d": "2025-12-12",
-          "c": 2,
-          "l": 1
-        },
-        {
-          "d": "2025-12-13",
-          "c": 0,
-          "l": 0
-        }
-      ],
       [
         {
           "d": "2025-12-14",
@@ -2150,6 +2113,43 @@
         },
         {
           "d": "2026-12-12",
+          "c": 0,
+          "l": 0
+        }
+      ],
+      [
+        {
+          "d": "2026-12-13",
+          "c": 1,
+          "l": 1
+        },
+        {
+          "d": "2026-12-14",
+          "c": 0,
+          "l": 0
+        },
+        {
+          "d": "2026-12-15",
+          "c": 0,
+          "l": 0
+        },
+        {
+          "d": "2026-12-16",
+          "c": 0,
+          "l": 0
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0,
+          "l": 0
+        },
+        {
+          "d": "2026-12-18",
+          "c": 0,
+          "l": 0
+        },
+        {
+          "d": "2026-12-19",
           "c": 0,
           "l": 0
         }
