@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T20:00:23.527Z",
+  "generated": "2026-12-14T22:52:17.448Z",
   "username": "inakm",
   "user": {
     "login": "inakm",
@@ -32,8 +32,18 @@
       "language": "HTML",
       "stars": 3,
       "forks": 0,
-      "pushedAt": "2026-12-12T20:50:47Z",
+      "pushedAt": "2026-12-13T20:00:24Z",
       "homepage": "https://inakm.github.io/"
+    },
+    {
+      "name": "blogs",
+      "description": "Official Blog of My ",
+      "url": "https://github.com/inakm/blogs",
+      "language": "Shell",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-14T13:40:09Z",
+      "homepage": "https://inakm.github.io/blogs/"
     },
     {
       "name": "wowroom",
@@ -74,19 +84,73 @@
       "forks": 0,
       "pushedAt": "2026-09-16T05:37:23Z",
       "homepage": "https://inakm.github.io/outward-dashboard/"
-    },
-    {
-      "name": "skylimit-telecalling-dash",
-      "description": "",
-      "url": "https://github.com/inakm/skylimit-telecalling-dash",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-08-27T13:15:55Z",
-      "homepage": "https://inakm.github.io/skylimit-telecalling-dash/"
     }
   ],
   "activity": [
+    {
+      "repo": "f9xr/f9xr",
+      "repoUrl": "https://github.com/f9xr/f9xr",
+      "date": "2026-12-13T15:01:16Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/dev9b",
+      "repoUrl": "https://github.com/f9xr/dev9b",
+      "date": "2026-12-13T14:54:57Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/quotyy",
+      "repoUrl": "https://github.com/f9xr/quotyy",
+      "date": "2026-12-13T12:23:49Z",
+      "type": "CreateEvent",
+      "text": "Created branch main in",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/quotyy",
+      "repoUrl": "https://github.com/f9xr/quotyy",
+      "date": "2026-12-13T13:41:54Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/dev9b",
+      "repoUrl": "https://github.com/f9xr/dev9b",
+      "date": "2026-12-13T14:03:21Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/quotyy",
+      "repoUrl": "https://github.com/f9xr/quotyy",
+      "date": "2026-12-13T13:33:54Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/quotyy",
+      "repoUrl": "https://github.com/f9xr/quotyy",
+      "date": "2026-12-13T12:34:58Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/f9xr.github.io",
+      "repoUrl": "https://github.com/f9xr/f9xr.github.io",
+      "date": "2026-12-13T07:23:04Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
     {
       "repo": "free-git-hosting/free-git-hosting.github.io",
       "repoUrl": "https://github.com/free-git-hosting/free-git-hosting.github.io",
@@ -118,70 +182,6 @@
       "type": "PushEvent",
       "text": "Pushed 1 commit to",
       "detail": ""
-    },
-    {
-      "repo": "f9xr/dev9b",
-      "repoUrl": "https://github.com/f9xr/dev9b",
-      "date": "2026-12-12T04:04:31Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/f9xr",
-      "repoUrl": "https://github.com/f9xr/f9xr",
-      "date": "2026-12-09T03:33:01Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/yoprompts",
-      "repoUrl": "https://github.com/f9xr/yoprompts",
-      "date": "2026-12-09T03:15:48Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/quotyy",
-      "repoUrl": "https://github.com/f9xr/quotyy",
-      "date": "2026-12-09T03:13:04Z",
-      "type": "MemberEvent",
-      "text": "Added a collaborator to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/f9xr",
-      "repoUrl": "https://github.com/f9xr/f9xr",
-      "date": "2026-12-06T09:14:44Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/f9xr",
-      "repoUrl": "https://github.com/f9xr/f9xr",
-      "date": "2026-12-06T19:19:48Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/yoprompts",
-      "repoUrl": "https://github.com/f9xr/yoprompts",
-      "date": "2026-12-06T16:55:17Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/dev9b",
-      "repoUrl": "https://github.com/f9xr/dev9b",
-      "date": "2026-12-06T17:27:56Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
     }
   ],
   "contributions": {
@@ -189,7 +189,7 @@
     "source": "scrape",
     "label": "Contributions in the last year",
     "from": "2025-12-14",
-    "to": "2026-12-13",
+    "to": "2026-12-14",
     "total": 707,
     "max": 39,
     "weeks": [
