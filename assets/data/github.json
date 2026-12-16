@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T22:52:17.448Z",
+  "generated": "2026-12-16T01:19:24.929Z",
   "username": "inakm",
   "user": {
     "login": "inakm",
@@ -20,8 +20,7 @@
     "languages": [
       "CSS",
       "HTML",
-      "JavaScript",
-      "Shell"
+      "JavaScript"
     ]
   },
   "repos": [
@@ -32,17 +31,17 @@
       "language": "HTML",
       "stars": 3,
       "forks": 0,
-      "pushedAt": "2026-12-13T20:00:24Z",
+      "pushedAt": "2026-12-14T22:52:18Z",
       "homepage": "https://inakm.github.io/"
     },
     {
       "name": "blogs",
       "description": "Official Blog of My ",
       "url": "https://github.com/inakm/blogs",
-      "language": "Shell",
+      "language": "HTML",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-14T13:40:09Z",
+      "pushedAt": "2026-12-15T12:40:05Z",
       "homepage": "https://inakm.github.io/blogs/"
     },
     {
@@ -87,6 +86,38 @@
     }
   ],
   "activity": [
+    {
+      "repo": "ttearncrypto/thedesisikka",
+      "repoUrl": "https://github.com/ttearncrypto/thedesisikka",
+      "date": "2026-12-14T12:53:53Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "inakm/blogs",
+      "repoUrl": "https://github.com/inakm/blogs",
+      "date": "2026-12-14T13:32:14Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "inakm/blogs",
+      "repoUrl": "https://github.com/inakm/blogs",
+      "date": "2026-12-14T13:40:10Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "inakm/blogs",
+      "repoUrl": "https://github.com/inakm/blogs",
+      "date": "2026-12-14T13:07:17Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
     {
       "repo": "f9xr/f9xr",
       "repoUrl": "https://github.com/f9xr/f9xr",
@@ -150,38 +181,6 @@
       "type": "PushEvent",
       "text": "Pushed 1 commit to",
       "detail": ""
-    },
-    {
-      "repo": "free-git-hosting/free-git-hosting.github.io",
-      "repoUrl": "https://github.com/free-git-hosting/free-git-hosting.github.io",
-      "date": "2026-12-13T07:12:26Z",
-      "type": "ForkEvent",
-      "text": "Forked",
-      "detail": ""
-    },
-    {
-      "repo": "ttearncrypto/thedesisikka",
-      "repoUrl": "https://github.com/ttearncrypto/thedesisikka",
-      "date": "2026-12-12T12:09:31Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/dev9b",
-      "repoUrl": "https://github.com/f9xr/dev9b",
-      "date": "2026-12-12T04:00:25Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/dev9b",
-      "repoUrl": "https://github.com/f9xr/dev9b",
-      "date": "2026-12-12T04:03:10Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
     }
   ],
   "contributions": {
@@ -189,7 +188,7 @@
     "source": "scrape",
     "label": "Contributions in the last year",
     "from": "2025-12-14",
-    "to": "2026-12-14",
+    "to": "2026-12-16",
     "total": 707,
     "max": 39,
     "weeks": [
