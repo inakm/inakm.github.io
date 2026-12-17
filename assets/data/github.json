@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T16:03:34.769Z",
+  "generated": "2026-12-17T11:45:07.470Z",
   "username": "inakm",
   "user": {
     "login": "inakm",
@@ -31,7 +31,7 @@
       "language": "HTML",
       "stars": 3,
       "forks": 0,
-      "pushedAt": "2026-12-16T01:19:25Z",
+      "pushedAt": "2026-12-16T16:03:36Z",
       "homepage": "https://inakm.github.io/"
     },
     {
@@ -86,6 +86,30 @@
     }
   ],
   "activity": [
+    {
+      "repo": "f9xr/quotyy",
+      "repoUrl": "https://github.com/f9xr/quotyy",
+      "date": "2026-12-17T01:59:15Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "inakm/blogs",
+      "repoUrl": "https://github.com/inakm/blogs",
+      "date": "2026-12-15T12:23:52Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "inakm/blogs",
+      "repoUrl": "https://github.com/inakm/blogs",
+      "date": "2026-12-15T12:16:43Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
     {
       "repo": "ttearncrypto/thedesisikka",
       "repoUrl": "https://github.com/ttearncrypto/thedesisikka",
@@ -157,30 +181,6 @@
       "type": "PushEvent",
       "text": "Pushed 1 commit to",
       "detail": ""
-    },
-    {
-      "repo": "f9xr/quotyy",
-      "repoUrl": "https://github.com/f9xr/quotyy",
-      "date": "2026-12-13T13:33:54Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/quotyy",
-      "repoUrl": "https://github.com/f9xr/quotyy",
-      "date": "2026-12-13T12:34:58Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/f9xr.github.io",
-      "repoUrl": "https://github.com/f9xr/f9xr.github.io",
-      "date": "2026-12-13T07:23:04Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
     }
   ],
   "contributions": {
@@ -188,7 +188,7 @@
     "source": "scrape",
     "label": "Contributions in the last year",
     "from": "2025-12-14",
-    "to": "2026-12-16",
+    "to": "2026-12-17",
     "total": 707,
     "max": 39,
     "weeks": [
