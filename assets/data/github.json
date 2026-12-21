@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:54:21.012Z",
+  "generated": "2026-12-21T13:08:54.108Z",
   "username": "inakm",
   "user": {
     "login": "inakm",
@@ -12,7 +12,7 @@
     "createdAt": "2023-02-24T22:43:10Z"
   },
   "stats": {
-    "publicRepos": 10,
+    "publicRepos": 11,
     "totalStars": 3,
     "totalForks": 0,
     "followers": 10,
@@ -31,8 +31,18 @@
       "language": "HTML",
       "stars": 3,
       "forks": 0,
-      "pushedAt": "2026-12-19T10:50:47Z",
+      "pushedAt": "2026-12-20T10:54:22Z",
       "homepage": "https://inakm.github.io/"
+    },
+    {
+      "name": "as-crosswalks",
+      "description": " Accounting Standards Crosswalk & Equivalence Matrix mapping IFRS, Ind AS, US GAAP, & Indian GAAP (AS) across core financial reporting areas.",
+      "url": "https://github.com/inakm/as-crosswalks",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-21T08:16:15Z",
+      "homepage": ""
     },
     {
       "name": "blogs",
@@ -73,19 +83,41 @@
       "forks": 0,
       "pushedAt": "2026-09-16T05:55:22Z",
       "homepage": "https://inakm.github.io/marketing-performance-dash/"
-    },
-    {
-      "name": "outward-dashboard",
-      "description": "",
-      "url": "https://github.com/inakm/outward-dashboard",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-09-16T05:37:23Z",
-      "homepage": "https://inakm.github.io/outward-dashboard/"
     }
   ],
   "activity": [
+    {
+      "repo": "f9xr/printworkflows",
+      "repoUrl": "https://github.com/f9xr/printworkflows",
+      "date": "2026-12-21T11:25:39Z",
+      "type": "MemberEvent",
+      "text": "Added a collaborator to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/yoprompts",
+      "repoUrl": "https://github.com/f9xr/yoprompts",
+      "date": "2026-12-19T04:05:37Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/quotyy",
+      "repoUrl": "https://github.com/f9xr/quotyy",
+      "date": "2026-12-19T04:00:32Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/yoprompts",
+      "repoUrl": "https://github.com/f9xr/yoprompts",
+      "date": "2026-12-19T02:42:12Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
     {
       "repo": "ttearncrypto/thedesisikka",
       "repoUrl": "https://github.com/ttearncrypto/thedesisikka",
@@ -149,38 +181,6 @@
       "type": "PushEvent",
       "text": "Pushed 1 commit to",
       "detail": ""
-    },
-    {
-      "repo": "inakm/blogs",
-      "repoUrl": "https://github.com/inakm/blogs",
-      "date": "2026-12-14T13:40:10Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "inakm/blogs",
-      "repoUrl": "https://github.com/inakm/blogs",
-      "date": "2026-12-14T13:07:17Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/f9xr",
-      "repoUrl": "https://github.com/f9xr/f9xr",
-      "date": "2026-12-13T15:01:16Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "f9xr/dev9b",
-      "repoUrl": "https://github.com/f9xr/dev9b",
-      "date": "2026-12-13T14:54:57Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
     }
   ],
   "contributions": {
@@ -188,8 +188,8 @@
     "source": "scrape",
     "label": "Contributions in the last year",
     "from": "2025-12-21",
-    "to": "2026-12-20",
-    "total": 691,
+    "to": "2026-12-21",
+    "total": 692,
     "max": 39,
     "weeks": [
       [
@@ -2124,8 +2124,8 @@
         },
         {
           "d": "2026-12-21",
-          "c": 0,
-          "l": 0
+          "c": 1,
+          "l": 1
         },
         {
           "d": "2026-12-22",
