@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T12:20:27.851Z",
+  "generated": "2026-12-26T11:45:19.757Z",
   "username": "inakm",
   "user": {
     "login": "inakm",
@@ -31,7 +31,7 @@
       "language": "HTML",
       "stars": 3,
       "forks": 0,
-      "pushedAt": "2026-12-24T12:34:25Z",
+      "pushedAt": "2026-12-25T12:20:29Z",
       "homepage": "https://inakm.github.io/"
     },
     {
@@ -86,6 +86,22 @@
     }
   ],
   "activity": [
+    {
+      "repo": "f9xr/articles",
+      "repoUrl": "https://github.com/f9xr/articles",
+      "date": "2026-12-25T12:20:35Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
+    {
+      "repo": "f9xr/articles",
+      "repoUrl": "https://github.com/f9xr/articles",
+      "date": "2026-12-25T12:11:11Z",
+      "type": "PushEvent",
+      "text": "Pushed 1 commit to",
+      "detail": ""
+    },
     {
       "repo": "mdahetasham/mdahetasham.github.io",
       "repoUrl": "https://github.com/mdahetasham/mdahetasham.github.io",
@@ -165,22 +181,6 @@
       "type": "PushEvent",
       "text": "Pushed 1 commit to",
       "detail": ""
-    },
-    {
-      "repo": "f9xr/quotyy",
-      "repoUrl": "https://github.com/f9xr/quotyy",
-      "date": "2026-12-17T01:59:15Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
-    },
-    {
-      "repo": "inakm/blogs",
-      "repoUrl": "https://github.com/inakm/blogs",
-      "date": "2026-12-15T12:23:52Z",
-      "type": "PushEvent",
-      "text": "Pushed 1 commit to",
-      "detail": ""
     }
   ],
   "contributions": {
@@ -188,7 +188,7 @@
     "source": "scrape",
     "label": "Contributions in the last year",
     "from": "2025-12-21",
-    "to": "2026-12-25",
+    "to": "2026-12-26",
     "total": 692,
     "max": 39,
     "weeks": [
